@@ -9,7 +9,7 @@
 //
 //   goose run 08-gslib-tour/14_yaml.goose
 import std;
-import gslib from "SorinS/gslib@9d0d5a486819dee9a37344e5eabf9ba6f1109973";
+import gslib from "SorinS/gslib@v0.9.4";
 import gslib.encoding.yaml;
 
 // Fixed-capacity strings, so a User is fixed-size and Config can hold a

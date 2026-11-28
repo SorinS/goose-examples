@@ -16,7 +16,7 @@
 
 import std;
 import os;
-import gslib from "SorinS/gslib@9d0d5a486819dee9a37344e5eabf9ba6f1109973";
+import gslib from "SorinS/gslib@v0.9.4";
 import gslib.net.http;
 import gslib.net.http.conn1;
 import web.server;

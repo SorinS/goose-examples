@@ -41,11 +41,10 @@ make build
 ### gslib
 
 The gslib examples (chapters 7 to 9) declare the package the way any
-program would, from GitHub, pinned to a commit (gslib's main after v0.7.0; a
-release tag is written the same way, `SorinS/gslib@v0.7.0`):
+program would, from GitHub, pinned to a release tag:
 
 ```goose
-import gslib from "SorinS/gslib@9d0d5a486819dee9a37344e5eabf9ba6f1109973";
+import gslib from "SorinS/gslib@v0.9.4";
 import gslib.crypto.bignum;
 ```
 

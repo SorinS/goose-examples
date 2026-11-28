@@ -5,11 +5,11 @@
 // own namespace (bignum::sha256, x509::..., http::...). Only imported
 // modules are compiled.
 //
-// Declared from GitHub, pinned to a commit (or later a release tag); the
-// compiler fetches it once into ~/.goose/pkg, and `goose fetch` does that
-// ahead of time for offline work:
+// Declared from GitHub, pinned to a release tag (or a commit, by its full
+// hash); the compiler fetches it once into ~/.goose/pkg, and `goose fetch`
+// does that ahead of time for offline work:
 //
-//   import gslib from "SorinS/gslib@9d0d5a486819dee9a37344e5eabf9ba6f1109973";
+//   import gslib from "SorinS/gslib@v0.9.4";
 //
 // To use a checkout on disk instead (say, to try unreleased changes),
 // use a path source, relative to this file. Nothing is copied, so edits
@@ -24,7 +24,7 @@
 //   goose run 07-packages/02_using_gslib.goose
 
 import std;
-import gslib from "SorinS/gslib@9d0d5a486819dee9a37344e5eabf9ba6f1109973";
+import gslib from "SorinS/gslib@v0.9.4";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.sha256;
 
