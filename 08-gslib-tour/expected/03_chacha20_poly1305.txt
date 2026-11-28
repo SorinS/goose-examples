@@ -1,0 +1,4 @@
+record 0: true "hello"
+record 1: true "a second record"
+record 2: true "and a third, rather longer"
+record 0 replayed as record 1 accepted: false

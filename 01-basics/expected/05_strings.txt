@@ -1,0 +1,19 @@
+hello, world! 42 [16 bytes]
+goose #1 of 3
+fixed hi! 3/8
+'key' -> 'some value'
+last 5 bytes: 'value'
+3 parts: ["alice", "30", "paris"]
+["go", "north"]
+port / 8080 / true
+1235 true 0 false
+0xff = 255 true
+00ff 00101010 3.14
+120 116 [97, 98]
+true -1
+QUIET
+alice | 30 | paris
+naïve: 6 bytes, 5 code points
+ada (36)
+usage: wc [-l] file
+  -l   count lines only

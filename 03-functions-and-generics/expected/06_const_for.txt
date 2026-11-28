@@ -1,0 +1,19 @@
+Point:
+  x = 2
+  y = 3
+  label = pt
+Config:
+  name = server
+  port = 8080
+  debug = false
+  required: name
+Shapes:
+  a Rect
+    w = 3
+    h = 4
+  a Dot
+Defaults per type:
+  0
+  0
+  0.0
+  false

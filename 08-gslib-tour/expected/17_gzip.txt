@@ -1,0 +1,4 @@
+gzip: 10690 -> 571 bytes, magic ok true, error ok
+round trip: ok, same bytes true
+corrupted: true
+10 MB of zeros as 10220 bytes of gzip; with a 64 KiB cap: limit exceeded

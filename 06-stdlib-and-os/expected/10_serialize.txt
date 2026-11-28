@@ -1,0 +1,4 @@
+saved 8 nodes in 202 bytes
+loaded: true, 8 nodes, 'the' x3, 'fox' x2
+after adding goose: 9 nodes, 'goose' x1
+tampered image accepted: false, nodes 0

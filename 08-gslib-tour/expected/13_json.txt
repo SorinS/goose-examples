@@ -1,0 +1,4 @@
+SKU-441 x2 at 19.99
+SKU-7 x1 at 5.0
+{"lines":2,"total":44.98,"memo":"quote \" and newline \n escaped"}
+malformed: false, json: expected ',' or '}' at byte 24

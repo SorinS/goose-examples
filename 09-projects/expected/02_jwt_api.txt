@@ -1,0 +1,12 @@
+POST /login  ->  401 Unauthorized  {"error":"bad user or password"}
+POST /login  ->  200 OK  {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE4MDAwMDA5MDAsImlhdCI6MTgwMDAwMDAwMCwiaXNzIjoiaHR0cHM6Ly9hcGkuZXhhbXBsZS5jb20iLCJzdWIiOiJhZGEiLCJyb2xlIjoiYWRtaW4ifQ.ro1X4-6vwyydBgkPi8LDBtJJPful13HX5nFAuh7lwzw"}
+POST /login  ->  200 OK  {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE4MDAwMDA5MDAsImlhdCI6MTgwMDAwMDAwMCwiaXNzIjoiaHR0cHM6Ly9hcGkuZXhhbXBsZS5jb20iLCJzdWIiOiJib2IiLCJyb2xlIjoidXNlciJ9.0pMbN27StFx7Y8KCypizuHGWibDIPnAEf4CN_7Y_PQg"}
+ada's token: 207 bytes, 3 dot-separated parts
+GET /api/me  ->  401 Unauthorized  {"error":"missing bearer token"}
+GET /api/me (with token)  ->  200 OK  {"user":"ada","role":"admin","expires_in":900}
+GET /api/admin (with token)  ->  200 OK  {"user":"ada","role":"admin","expires_in":900}
+GET /api/admin (with token)  ->  403 Forbidden  {"error":"admins only"}
+GET /api/me (with token)  ->  401 Unauthorized  {"error":"jwx: signature verification failed"}
+POST /login  ->  400 Bad Request  {"error":"json: expected a string at byte 9"}
+GET /nowhere (with token)  ->  404 Not Found  {"error":"no such route"}
+GET /api/me (with token)  ->  401 Unauthorized  {"error":"jwt: \"exp\" not satisfied"}

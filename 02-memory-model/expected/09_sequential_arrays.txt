@@ -1,0 +1,10 @@
+walk: ada 36
+walk: grace 45
+walk: linus 20
+walk: barbara 41
+by index: grace
+1. grace (45)
+2. barbara (41)
+3. ada (36)
+4. linus (20)
+28 bytes for 4 records, names included

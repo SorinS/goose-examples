@@ -1,0 +1,6 @@
+key made for "Example Signer <signer@example.com>"
+cleartext message starts: -----BEGIN PGP SIGNED MESSAGE-----
+public key block: true (no private part)
+verified: ok, text "Release 1.0 is out.
+The tarball's SHA-256 is in SHA256SUMS."
+altered message: openpgp: signature verification failed

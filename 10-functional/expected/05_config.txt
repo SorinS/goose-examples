@@ -1,0 +1,8 @@
+port=8080: port 8080
+  listening on 8080
+port=99999: out of range, using 80
+  listening on 80
+port=http: not a number, using 80
+  listening on 80
+host=example.com: no port, using 80
+  listening on 80

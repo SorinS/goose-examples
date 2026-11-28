@@ -1,0 +1,12 @@
+GET / HTTP/1.1  ->  HTTP/1.1 200 OK  [26 bytes]
+GET /hello.txt HTTP/1.1  ->  HTTP/1.1 200 OK  [11 bytes]
+GET /notes/todo.md?download=1 HTTP/1.1  ->  HTTP/1.1 200 OK  [22 bytes]
+GET /notes/ HTTP/1.1  ->  HTTP/1.1 404 Not Found  [14 bytes]
+GET /missing.txt HTTP/1.1  ->  HTTP/1.1 404 Not Found  [14 bytes]
+GET /../secret.txt HTTP/1.1  ->  HTTP/1.1 400 Bad Request  [16 bytes]
+GET /%2e%2e/secret.txt HTTP/1.1  ->  HTTP/1.1 400 Bad Request  [16 bytes]
+GET /notes/..%2f..%2fsecret.txt HTTP/1.1  ->  HTTP/1.1 400 Bad Request  [16 bytes]
+GET /bad%zzescape HTTP/1.1  ->  HTTP/1.1 400 Bad Request  [16 bytes]
+POST /hello.txt HTTP/1.1  ->  HTTP/1.1 405 Method Not Allowed  [23 bytes]
+GET / HTTP/9.9 extra  ->  HTTP/1.1 400 Bad Request  [0 bytes]
+body of /hello.txt: plain text

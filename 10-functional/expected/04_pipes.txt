@@ -1,0 +1,4 @@
+pipe3(3, inc, square, show) = <16>
+40 halved twice, plus 10: 20
+40 halved four times: -1 (5 is odd: none)
+pipe2(1, shift, square) = 64

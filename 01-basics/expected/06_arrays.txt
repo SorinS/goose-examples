@@ -1,0 +1,14 @@
+[1, 2, 3, 4] 8 [7, 8, 9]
+small [10, 20] len 2 cap 4
+sized len 1 cap 16
+grow [0, 1, 4, 9, 16, 25, 100, 200]
+popped 3, left [1, 2]
+total(fixed)=10 total(grow)=355 total(grow[1..4])=14 total(grow[^2..])=300
+view[0] after fixed[0] = 99: 99
+stack == [1, 2]: true
+sorted [1, 3, 5, 7, 9], has 9: true, sum 25
+descending [9, 7, 5, 3, 1]
+  name0
+  name1
+  name2
+fixed_names[1] = grace

@@ -1,0 +1,4 @@
+Content-Type: multipart/form-data; boundary=...; body 620 bytes
+title: Holiday in Zürich
+tags: lake mountains
+file notes.txt (text/plain), 23 bytes, lines: 2

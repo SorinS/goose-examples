@@ -1,0 +1,5 @@
+good chain:            ok
+wrong host name:       host name does not match
+intermediate missing:  unknown issuer
+checked in 91 days:    expired
+impostor root trusted: bad signature

@@ -1,0 +1,7 @@
+ok   example.com:443 -> example.com port 443
+bad  example.com
+bad  example.com:http
+bad  :80
+bad  localhost:99999
+found grace, now 46
+nobody found: false

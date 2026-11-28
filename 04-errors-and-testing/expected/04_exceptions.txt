@@ -1,0 +1,6 @@
+caught: cannot load item 42
+sum 6
+line 2: not a number
+line 2: negative
+error code 7
+finally runs

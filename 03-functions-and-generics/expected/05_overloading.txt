@@ -1,0 +1,8 @@
+int 7
+float 2.5
+bool true
+something: [4, 8, 15]
+2 ints, first 8
+text 'goose'
+something: 21.5°C
+[#ff8000, #000010] 7 bytes

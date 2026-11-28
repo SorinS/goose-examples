@@ -1,0 +1,9 @@
+8080: a number, as a size: 8080
+  numbered 8080, doubled 16160
+  swapped, left or 0: 8080
+auto: a name, as a size: 4
+  named auto
+  swapped, left or 0: 0
+-1: a number, as a size: -1
+  numbered -1, doubled -2
+  swapped, left or 0: -1

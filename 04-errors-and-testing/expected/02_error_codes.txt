@@ -1,0 +1,5 @@
+'Ada_Lovelace' -> 'ada_lovelace'
+'': error -1 (empty)
+'a_very_long_username': error -2 (too long)
+'bad name': error -3 (bad character)
+'goose42' -> 'goose42'

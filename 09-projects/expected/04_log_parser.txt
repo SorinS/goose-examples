@@ -1,0 +1,21 @@
+60 requests, 2 lines skipped (lines [18, 42])
+
+status classes:
+  2xx  44
+  3xx  9
+  4xx  7
+  5xx  0
+bytes sent: 292380 (4873 per request)
+7 distinct clients
+
+top paths:
+  14  /js/app.js
+  12  /
+   8  /api/items
+   7  /css/site.css
+   7  /images/logo.png
+
+paths that failed (4xx and 5xx):
+  /favicon.ico x3
+  /admin x2
+  /api/items/42 x2

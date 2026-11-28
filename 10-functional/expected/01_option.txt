@@ -1,0 +1,6 @@
+user 1: found, age or -1: 34, in months: 408, adult: true
+user 2: found, age or -1: 17, in months: 204, adult: false
+user 3: found, age or -1: 61, in months: 732, adult: true
+user 9: missing, age or -1: -1, in months: 0, adult: false
+user 2 is a minor
+user 9 is nobody

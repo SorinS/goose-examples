@@ -1,0 +1,19 @@
+healthy hurt down
+terrain 0: ground
+terrain 2: water
+terrain 7: hot
+terrain 11: hot
+terrain 20: rock
+ranges: 0 1 2 10 11 12 
+xs[0] = 10
+xs[1] = 20
+xs[2] = 30
+while ended at 3, loop found 10
+even 0
+even 2
+even 4
+verdict: dead
+  visiting a at depth 1
+depth after visit: 0
+in the block
+block done (deferred)

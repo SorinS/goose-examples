@@ -1,0 +1,2 @@
+worker saw 101, set its copy to 1101, its greeting is 29 bytes
+main still has counter 101 and greeting 'hello'

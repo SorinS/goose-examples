@@ -1,0 +1,4 @@
+both valid: true
+equal: true
+low-order peer accepted: false
+derived 32-byte key and 12-byte iv; bob derives the same key: true

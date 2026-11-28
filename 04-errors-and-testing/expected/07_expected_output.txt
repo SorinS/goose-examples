@@ -1,0 +1,6 @@
+the    4 ####
+dog    2 ##
+fox    2 ##
+and    1 #
+barks  1 #
+11 distinct words

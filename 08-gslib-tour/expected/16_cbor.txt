@@ -1,0 +1,4 @@
+35 bytes: a462696443010203646c65677302646e616d6565676f6f736566776569676874f94480
+diagnostic: {"id": h'010203', "legs": 2, "name": "goose", "weight": 4.5}
+goose has 2 legs and weighs 4.5; wings found: false
+duplicate key: duplicate map key

@@ -1,0 +1,3 @@
+71 bytes embedded
+1| Welcome to the goose examples.
+2| This text was embedded at compile time.

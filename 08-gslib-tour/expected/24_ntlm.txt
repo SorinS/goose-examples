@@ -1,0 +1,9 @@
+> NEGOTIATE 40 bytes
+< CHALLENGE 178 bytes
+> AUTHENTICATE 382 bytes (NTLMv2, MIC, channel bindings, target name)
+server: EXAMPLE\alice logged on
+server unwrapped: GET /payroll
+client unwrapped: 200 OK
+replayed AUTHENTICATE: logon failure
+wrong password: logon failure
+NTLMv1 response: LM or NTLMv1 refused

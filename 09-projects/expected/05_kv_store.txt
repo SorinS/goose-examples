@@ -1,0 +1,16 @@
+refuses a 40-byte key: true
+first session, 3 keys:
+  city = Paris
+  editor = emacs
+  language = Goose
+after a restart (log replayed):
+  city = Paris
+  editor = emacs
+  language = Goose
+get editor -> emacs (true)
+after compact, two more changes and a restart:
+  editor = emacs
+  language = Goose
+  year = 2026
+get city -> found false
+damaged snapshot accepted: false

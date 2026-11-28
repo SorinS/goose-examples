@@ -1,0 +1,8 @@
+Unit { 1, 100, 1.5, 2.5, "scout" }
+tank has 50 hp
+Unit { 3, 100, 0.0, 0.0, "" } / selected.hp = 100
+a.hp 100, d.hp 70
+(1.0, 2.0) + (0.5, 0.5) = (1.5, 2.5); doubled (3.0, 5.0); |r|^2 = 34.0
+p == V2 { 1.0, 2.0 }: true
+account 7 balance 150
+Pair<i64> { 1, 2 } Pair<f64> { 0.5, 1.5 }

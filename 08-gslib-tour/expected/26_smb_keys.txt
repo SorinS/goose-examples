@@ -1,0 +1,6 @@
+signing key    8765949dfeaee105ce9118b45be988f0
+encryption key a2f5e80e5d59103034f32e52f698e5ec
+decryption key 748c50868c90f302962a5c35f5f9a8bf
+transformed    187 bytes, tag bd73d97d2bc9001bcafac0fdff5feebc
+decrypted      the same WRITE
+GMAC signature 32e8c1c0d814298bb009899649850d92 (verifies)

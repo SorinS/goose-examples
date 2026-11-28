@@ -1,0 +1,4 @@
+outer
+longest: inner, longer text
+w: outer text
+xs[0] = 111, r1 .== r2: true

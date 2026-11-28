@@ -1,0 +1,9 @@
+7 / 2 = 3 ok=true
+1 / 0 ok=false
+divide(9, 3) = 3
+r=2 good=true
+min -2 max 15
+100 -5 20
+49 49 99
+counter 16
+total 25

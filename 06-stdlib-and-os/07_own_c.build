@@ -1,0 +1,4 @@
+// The build sidecar of 07_own_c.goose: C that belongs to the program.
+// c_headers are included into the generated C, so they can use Goose's
+// types; c_sources would be compiled separately and linked.
+c_headers = ["c/checksum.h"];

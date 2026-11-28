@@ -1,0 +1,4 @@
+modulus: 2048 bits
+PSS: signed true, 256 bytes; verifies true, on another message false
+PKCS #1 v1.5: verifies true
+OAEP: 256-byte ciphertext, decrypts true to "attack at dawn"

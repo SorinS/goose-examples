@@ -1,0 +1,9 @@
+RFC 3962 aes256 key at 1200 iterations: 55a6ac740ad17b4846941051e1e8b0a7548d93b0ab30a8bc3ff16280382b8c2a
+aes256-cts-hmac-sha1-96: key 32 bytes, 40 bytes encrypt to 68, checksum 12 bytes; tampering: krb5: integrity check failed
+aes128-cts-hmac-sha1-96: key 16 bytes, 40 bytes encrypt to 68, checksum 12 bytes; tampering: krb5: integrity check failed
+aes256-cts-hmac-sha384-192: key 32 bytes, 40 bytes encrypt to 80, checksum 24 bytes; tampering: krb5: integrity check failed
+aes128-cts-hmac-sha256-128: key 16 bytes, 40 bytes encrypt to 72, checksum 16 bytes; tampering: krb5: integrity check failed
+camellia256-cts-cmac: key 32 bytes, 40 bytes encrypt to 72, checksum 16 bytes; tampering: krb5: integrity check failed
+des3-cbc-sha1: key 24 bytes, 40 bytes encrypt to 68, checksum 20 bytes; tampering: krb5: integrity check failed
+arcfour-hmac: key 16 bytes, 40 bytes encrypt to 64, checksum 16 bytes; tampering: krb5: integrity check failed
+PRF: 16 bytes; KRB-FX-CF2 of an aes256 and an aes128-sha256 key: an aes256-cts-hmac-sha1-96 key

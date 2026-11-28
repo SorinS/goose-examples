@@ -1,0 +1,7 @@
+1: first line
+2: second line
+3: third line
+files: ["a.txt", "b.txt", "notes.txt", "settings.ini"]
+read a missing file: false, appended 0 bytes
+exists: true, is_dir: true, notes is a dir: false
+cleaned up: true, still there: false

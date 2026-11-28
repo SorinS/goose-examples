@@ -1,0 +1,7 @@
+[11, 20, 31] c=99 r=31
+same element: true, equal value: true
+xs[3] = 41 after 1000 more pushes
+first >= 5 is 5
+none >= 100: true
+40 0
+list sum 6

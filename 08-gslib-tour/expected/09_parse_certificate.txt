@@ -1,0 +1,19 @@
+subject  CN=www.example.com,O=Goose Examples
+issuer   CN=Goose Examples Test Root,O=Goose Examples
+serial   41B37813BA399CC2CA1FA9A263399E08
+valid    2026-01-01 to 2036-01-01
+key      Ed25519, CA false
+DNS name www.example.com
+DNS name example.com
+usage    TLS server authentication
+sha256   8a663a46644222e419e2c238854e4fc54e0b41c95ff1137415f29b43371e3c2a
+matches www.example.com true, mail.example.com false
+
+subject  CN=Goose Examples Test Root,O=Goose Examples
+issuer   CN=Goose Examples Test Root,O=Goose Examples
+serial   196E9C2D233EB645A02F03614FCE759E
+valid    2026-01-01 to 2036-01-01
+key      ECDSA P-256, CA true
+sha256   6eccc178acbc10ecabfb6cc3b0b48b2cd9d91b2e0f16bc7e33e889a1b55db08a
+self-signed, signature ok
+

@@ -1,0 +1,6 @@
+27 takes 111 steps
+97 takes 118 steps
+871 takes 178 steps
+6171 takes 261 steps
+77031 takes 350 steps
+837799 takes 524 steps

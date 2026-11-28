@@ -1,0 +1,5 @@
+dice: [3, 4, 4, 1, 4, 5, 3, 3, 2, 2]
+60000 rolls, each face within 5% of 10000: true
+shuffled: [9, 2, 1, 10, 8, 5, 4, 6, 3, 7]
+a float in [0, 1): 0.722117
+a live roll is between 1 and 6: true

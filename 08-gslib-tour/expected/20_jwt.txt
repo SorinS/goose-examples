@@ -1,0 +1,6 @@
+token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsib3JkZXJzLWFwaSJdLCJleHAiOjE4MDAwMDAzMDAsImlhdCI6MTgwMDAwMDAwMCwiaXNzIjoiaHR0cHM6Ly9hdXRoLmV4YW1wbGUuY29tIiwic3ViIjoidXNlci00MiIsInNjb3BlIjoib3JkZXJzOnJlYWQifQ.39jKkhd7Ects9HP5xF4ljV0CBMf8Q6WKcQRaPKPsXBo
+a minute later: ok, sub user-42, scope orders:read
+an hour later: jwt: "exp" not satisfied
+for admin-api: jwt: "aud" not satisfied
+wrong secret: jwx: signature verification failed
+EdDSA token verified with the public key: ok

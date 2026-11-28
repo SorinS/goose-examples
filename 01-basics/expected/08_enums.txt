@@ -1,0 +1,10 @@
+big circle area 12.56636
+rectangle area 6.0
+square area 1.0
+total area 19.56636
+Circle { 2.0 } round: true
+Rect { 2.0, 3.0 } round: false
+Rect { 1.0, 1.0 } round: false
+[Circle { 1.0 }, Rect { 3.0, 3.0 }, Shape.Dot] in 27 bytes (fixed mode needs 17 per value)
+Color.Red #ff0000
+Color.Blue #0000ff

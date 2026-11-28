@@ -1,0 +1,5 @@
+stand-in key: external true, P-256 true
+certificate made, 1 signature by the token
+subject: CN=device-7,O=Example
+self-signature: ok
+a token that refuses: signing failed

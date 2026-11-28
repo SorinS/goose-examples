@@ -1,0 +1,6 @@
+p P { 1, 2 }, q P { 10, 2 }
+a after alias.push(4): [1, 2, 3, 4]
+a [1, 2, 3, 4], b [1, 2, 3, 4, 5]
+sum(a) = 10
+grow_and_count(copy(a)) = 5; a still has 4
+squares [0, 1, 4, 9, 16, 25]

@@ -1,0 +1,9 @@
+GET /index.html -> 200
+GET /missing -> 404
+POST /api/login -> 200
+GET /index.html -> 304
+599 bytes served
+1 error responses; any POST: true
+'login' at 113..118: login
+Hello goose, you have 3 messages.
+bad pattern: regex: anchors are not supported at offset 0 in ^anchored

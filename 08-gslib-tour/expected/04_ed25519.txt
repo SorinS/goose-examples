@@ -1,0 +1,6 @@
+public key 32 bytes, signature 64 bytes
+verifies: true
+on another message: false
+bent signature: false
+someone else's key: false
+deterministic: true

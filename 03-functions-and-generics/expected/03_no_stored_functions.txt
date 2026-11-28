@@ -1,0 +1,5 @@
+unknown op: bogus
+Add { 1 } -> 6
+Mul { 2 } -> 12
+Mul { 2 } -> 24
+Op.Neg -> -24

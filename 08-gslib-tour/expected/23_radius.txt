@@ -1,0 +1,6 @@
+Access-Request: 73 bytes, Message-Authenticator first: true
+server: alice from switch-3, password right
+NAS: Access-Accept, "welcome"
+a changed byte: Message-Authenticator wrong or missing
+a wrong secret: Message-Authenticator wrong or missing
+an answer to another request: wrong authenticator (or shared secret)

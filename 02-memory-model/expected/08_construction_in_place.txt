@@ -1,0 +1,5 @@
+["word0", "word1", "word2"]
+alice owes 4498 cents over 2 items
+bob owes 750 cents over 1 items
+45 bytes for the whole order book
+4 orders

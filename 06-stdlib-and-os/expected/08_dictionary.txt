@@ -1,0 +1,5 @@
+ada is 37, has bob: false, count 3
+after remove: 2 entries
+'the' appears 3 times among 9 distinct words
+(1,1) live: true, (5,5) live: false
+sorted keys: ["brown", "dog", "end", "fox", "jumps", "lazy", "over", "quick", "the"]

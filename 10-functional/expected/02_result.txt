@@ -1,0 +1,7 @@
+75: ok, value or -1: 75, as a fraction: 0.75, error moved: 0
+250: error, value or -1: -1, as a fraction: -1.0, error moved: 200
+abc: error, value or -1: -1, as a fraction: -1.0, error moved: 100
+0: ok, value or -1: 0, as a fraction: 0.0, error moved: 0
+try: 42
+do with depth 3: error 2
+do with depth 1: 10

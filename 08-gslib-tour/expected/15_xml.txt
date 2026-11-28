@@ -1,0 +1,5 @@
+feed: Goose news (feed in http://www.w3.org/2005/Atom)
+entry 1: Release 1.0 -> https://example.com/1
+entry 2: Fish & chips -> https://example.com/2
+XXE attempt: doctype
+mismatched tags: tag at line 1, column 7

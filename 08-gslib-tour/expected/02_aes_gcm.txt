@@ -1,0 +1,4 @@
+plaintext 26 bytes -> sealed 42 bytes (ciphertext + 16-byte tag)
+opened: true "meet me at the usual place"
+tampered ciphertext accepted: false (plaintext 0 bytes)
+changed header accepted: false

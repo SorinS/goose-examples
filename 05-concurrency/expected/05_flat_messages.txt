@@ -1,0 +1,5 @@
+line 0: 12 words, 39 letters
+line 1: 12 words, 43 letters
+line 2: 12 words, 47 letters
+line 3: 12 words, 45 letters
+48 words in all

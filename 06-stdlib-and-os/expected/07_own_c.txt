@@ -1,0 +1,3 @@
+adler32(Wikipedia) = 300286872
+bytes: min 87 max 112 count 9
+hello, made in C

@@ -1,0 +1,2 @@
+// The C this program needs: the listening sockets of web/socket.c.
+c_sources = ["web/socket.c"];

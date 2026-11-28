@@ -1,0 +1,10 @@
+gaps [4, 7, 1, 7, 19]
+evens [4, 8, 16, 42], doubled [8, 16, 30, 32, 46, 84], total 108
+first > 10: 15
+any > 40: true, count odd: 2
+gaps descending [19, 7, 7, 4, 1]
+first multiple of 7 in 10..40 stepping 3: 28
+7 45
+  a is 1
+  b is 2
+  c is 3

@@ -1,0 +1,7 @@
+port 8080, timeout 2.5
+  alice uid 1000 admin true
+  bob uid 1001 admin false
+bad config accepted: false
+yaml: unmarshal errors:
+  line 1: cannot unmarshal !!str `eighty` into int64
+  line 4: cannot unmarshal !!str `maybe` into bool

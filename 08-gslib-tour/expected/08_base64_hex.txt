@@ -1,0 +1,9 @@
+hex        fbff00676f3e -> back true
+hex "zz"   valid false
+base64     +/8AZ28+ -> back true
+base64 "a!" valid false
+base64url  -_8AZ28- -> back true
+-----BEGIN EXAMPLE DATA-----
++/8AZ28+
+-----END EXAMPLE DATA-----
+PEM blocks 1, valid true

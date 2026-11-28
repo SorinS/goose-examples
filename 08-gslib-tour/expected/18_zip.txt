@@ -1,0 +1,4 @@
+archive: 416 bytes
+  docs/README.txt: 1440 -> 149 bytes
+  hello.txt: 11 -> 13 bytes
+hello.txt says: hello, zip
