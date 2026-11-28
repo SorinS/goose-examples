@@ -44,7 +44,7 @@ The gslib examples (chapters 7 to 9) declare the package the way any
 program would, from GitHub, pinned to a release tag:
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.bignum;
 ```
 

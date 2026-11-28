@@ -7,7 +7,7 @@
 //
 //   goose run 08-gslib-tour/25_kerberos_keys.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.krb5;
 import gslib.krb5.crypto;
 

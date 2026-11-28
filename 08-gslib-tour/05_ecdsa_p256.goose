@@ -8,7 +8,7 @@
 //
 //   goose run 08-gslib-tour/05_ecdsa_p256.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.ec;
 

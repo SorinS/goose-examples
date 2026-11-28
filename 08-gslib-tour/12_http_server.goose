@@ -13,7 +13,7 @@
 //
 // test: network
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.net;
 import gslib.net.http;
 import gslib.net.http.conn1;

@@ -9,7 +9,7 @@
 // hash); the compiler fetches it once into ~/.goose/pkg, and `goose fetch`
 // does that ahead of time for offline work:
 //
-//   import gslib from "SorinS/gslib@v0.9.4";
+//   import gslib from "SorinS/gslib@v0.9.5";
 //
 // To use a checkout on disk instead (say, to try unreleased changes),
 // use a path source, relative to this file. Nothing is copied, so edits
@@ -24,7 +24,7 @@
 //   goose run 07-packages/02_using_gslib.goose
 
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.sha256;
 

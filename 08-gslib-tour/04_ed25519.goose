@@ -9,7 +9,7 @@
 //
 //   goose run 08-gslib-tour/04_ed25519.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.ed25519;
 

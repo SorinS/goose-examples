@@ -11,7 +11,7 @@
 //
 //   goose run 08-gslib-tour/23_radius.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.radius;
 
 let SECRET = "a long random shared secret";

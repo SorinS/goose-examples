@@ -12,7 +12,7 @@
 // test: varies
 
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.webauthn;
 import gslib.webauthn.register;
 import gslib.encoding.cbor;

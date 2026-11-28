@@ -13,7 +13,7 @@
 //
 //   goose run 08-gslib-tour/28_signer.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.x509;
 import gslib.crypto.x509.keys;
 import gslib.crypto.x509.create;

@@ -10,7 +10,7 @@
 //   goose run 08-gslib-tour/10_verify_chain.goose
 import std;
 import os;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.x509;
 import gslib.crypto.bignum;
 import gslib.crypto.x509.keys;

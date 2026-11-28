@@ -8,7 +8,7 @@
 //   goose run 08-gslib-tour/26_smb_keys.goose
 
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.smb;
 import gslib.smb.crypto;
 

@@ -9,7 +9,7 @@
 //
 //   goose run 08-gslib-tour/02_aes_gcm.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.gcm;
 import gslib.entropy;

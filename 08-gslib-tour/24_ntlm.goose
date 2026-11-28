@@ -9,7 +9,7 @@
 //   goose run 08-gslib-tour/24_ntlm.goose
 
 import std;
-import gslib from "SorinS/gslib@v0.9.4";
+import gslib from "SorinS/gslib@v0.9.5";
 import gslib.ntlm;
 import gslib.ntlm.crypto;
 import gslib.ntlm.messages;
