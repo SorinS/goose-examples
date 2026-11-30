@@ -13,10 +13,11 @@
 //
 //   goose run 08-gslib-tour/32_ed448_x448.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ed448;
-import gslib.crypto.bignum.x448;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.ed448;
+import crypto.bignum.x448;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

@@ -14,11 +14,12 @@
 //
 //   goose run 08-gslib-tour/66_scep.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.scep;
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.create;
 
 let NOW: i64 = 1800000000;
 let PKI = "/scep?operation=PKIOperation";

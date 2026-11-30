@@ -14,14 +14,15 @@
 //
 //   goose run 08-gslib-tour/64_saml.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.saml;
 import gslib.saml.metadata;
 import gslib.saml.sp;
 import gslib.saml.idp;
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.create;
 
 let NOW: i64 = 1780000000;     // 2026-05-28, inside the certificates' year
 

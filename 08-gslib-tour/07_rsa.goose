@@ -9,9 +9,10 @@
 //
 //   goose run 08-gslib-tour/07_rsa.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.rsa;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.rsa;
 
 fn main() {
     let key = bignum::rsa_generate(2048);

@@ -1,8 +1,8 @@
 // A TLS 1.3 client: HTTPS GET of https://example.com/, with I/O kept apart.
 //
-// gslib's TLS does no I/O of its own ("sans-I/O"): the connection object
-// turns bytes received into bytes to send and application data, and the
-// program moves those bytes over a socket (`net::dial/read/write`). The
+// goose-crypto's TLS does no I/O of its own ("sans-I/O"): the connection
+// object turns bytes received into bytes to send and application data, and
+// the program moves those bytes over a socket (`net::dial/read/write`). The
 // same code could run over a pipe, a test buffer or a proxy. The server's
 // certificate is checked against the system's root CAs and the host name.
 //
@@ -12,9 +12,10 @@
 //
 // test: network
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.tls;
-import gslib.crypto.tls.handshake;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.tls;
+import crypto.tls.handshake;
 import gslib.net;
 
 // Sends whatever the connection produced, then empties the buffer.

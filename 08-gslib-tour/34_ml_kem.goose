@@ -9,7 +9,7 @@
 // runs `mlkem_decaps` on the ciphertext to get the same secret. The
 // private key is just a 64-byte seed; everything else is derived from it,
 // which makes the known answer below possible: openssl's encapsulation key
-// for the all-zero seed, compared through its SHA-256 (from gslib's
+// for the all-zero seed, compared through its SHA-256 (from goose-crypto's
 // tests). A changed ciphertext does not fail: it decapsulates to an
 // unrelated secret ("implicit rejection"), so an attacker probing the
 // receiver learns nothing; the protocol notices later, when the keys
@@ -17,11 +17,12 @@
 //
 //   goose run 08-gslib-tour/34_ml_kem.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mlkem;
-import gslib.crypto.bignum.sha256;
-import gslib.crypto.bignum.ct;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.mlkem;
+import crypto.bignum.sha256;
+import crypto.bignum.ct;
 import gslib.encoding.hex;
 
 fn main() {

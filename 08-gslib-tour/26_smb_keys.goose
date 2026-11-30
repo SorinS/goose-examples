@@ -8,9 +8,10 @@
 //   goose run 08-gslib-tour/26_smb_keys.goose
 
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.smb;
-import gslib.smb.crypto;
+import gslib.smb.smb_crypto;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

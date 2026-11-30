@@ -9,12 +9,14 @@
 // message, is ASN.1 BER. A user's input put into a filter goes through
 // `escape_filter` so its `*` and `)` stay text. The request the client
 // writes here is byte for byte what Go's go-ldap writes (gslib checks
-// against it), and is read back apart with gslib's asn1, as a server would.
+// against it), and is read back apart with goose-crypto's asn1, as a server
+// would.
 //
 //   goose run 08-gslib-tour/56_ldap.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.encoding.asn1;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.asn1;
 import gslib.encoding.hex;
 import gslib.net.ldap;
 import gslib.net.ldap.dn;

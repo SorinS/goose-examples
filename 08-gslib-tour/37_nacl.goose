@@ -10,14 +10,15 @@
 // needs only the receiver's public key: an ephemeral key pair is made per
 // message and its public half travels in the box, so the sender stays
 // anonymous. The argument order is NaCl's: message, nonce, then keys. The
-// known answers come from gslib's tests, recorded from Go's x/crypto;
+// known answers come from goose-crypto's tests, recorded from Go's x/crypto;
 // `box_seal_anonymous_with` takes the ephemeral key, for such tests only.
 //
 //   goose run 08-gslib-tour/37_nacl.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.nacl;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.nacl;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

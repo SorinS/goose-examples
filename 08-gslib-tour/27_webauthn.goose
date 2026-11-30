@@ -12,15 +12,16 @@
 // test: varies
 
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.webauthn;
 import gslib.webauthn.register;
 import gslib.encoding.cbor;
 import gslib.encoding.cbor.cose;
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.sha256;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.bignum;
+import crypto.bignum.sha256;
 import gslib.jwx;
 
 let RP_ID = "example.org";

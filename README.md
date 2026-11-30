@@ -7,9 +7,11 @@ only the language and its standard library; chapters 8 and 9 use
 [gslib](https://github.com/SorinS/gslib), the library collection
 (cryptography, X.509, TLS, HTTP, YAML, XML, compression, JOSE, OpenPGP,
 Kerberos, NTLM, RADIUS, SMB, WebAuthn and more) that fills in what the
-standard library leaves out; chapter 10 is functional programming with
-`fun` (Option, Result, Either and pipes), a package of its own carried in
-the chapter.
+standard library leaves out, with the package it is built on,
+[goose-crypto](https://github.com/SorinS/goose-crypto), which holds the
+cryptography (bignum, ASN.1, X.509, TLS, SSH and entropy); chapter 10 is
+functional programming with `fun` (Option, Result, Either and pipes), a
+package of its own carried in the chapter.
 
 Every example is a complete program with a `fn main`. Most run offline; the
 few that need the network, Windows or hardware say so in their header, and
@@ -44,20 +46,32 @@ The gslib examples (chapters 7 to 9) declare the package the way any
 program would, from GitHub, pinned to a release tag:
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
 ```
 
-The compiler fetches it once into `~/.goose/pkg` (`goose fetch file.goose`
+gslib is built on goose-crypto, the package with the cryptography
+(bignum, asn1, x509, tls, ssh and entropy), and names it in its own
+entry file. A root file that declares gslib therefore declares crypto
+too, from exactly that source (another source is a compile error, and
+leaving it out is an error that names the line to add), and imports
+those modules from it: `crypto.bignum`, `crypto.x509`, `crypto.tls`.
+
+The compiler fetches both once into `~/.goose/pkg` (`goose fetch file.goose`
 does that ahead of time, for working offline). To move to a newer gslib,
-change the tag. A commit can be pinned too, by its full hash: the fetch
+change the tag, and crypto's too if the new gslib names a newer
+goose-crypto. A commit can be pinned too, by its full hash: the fetch
 asks GitHub for exactly that ref, and an abbreviated hash is not found.
 To use a gslib checkout on disk instead, use a path source, relative to
 the file that declares it:
 
 ```goose
 import gslib from "../../gslib.git";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 ```
+
+crypto keeps the GitHub source gslib names, even then.
 
 gslib's C parts (its sockets, for one) are compiled with the system C
 compiler the first time a program needs them, under `goose run` too, so
@@ -164,7 +178,7 @@ All of these need `goose build` (threads do not run in-process).
 ### [07-packages](07-packages/)
 
 - `01_local_package.goose` (with `pkgs/mathx/`): a package of your own, declared by path, with a second module imported by name.
-- `02_using_gslib.goose`: declaring gslib, importing just the modules you need, and the git form for your own programs.
+- `02_using_gslib.goose`: declaring gslib and the goose-crypto it is built on, importing just the modules you need, and the git form for your own programs.
 
 ### [08-gslib-tour](08-gslib-tour/)
 

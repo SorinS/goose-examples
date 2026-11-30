@@ -11,12 +11,13 @@
 //
 //   goose run 08-gslib-tour/21_openpgp.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.openpgp;
-import gslib.crypto.openpgp.armor;
-import gslib.crypto.openpgp.keyring;
-import gslib.crypto.openpgp.keygen;
-import gslib.crypto.openpgp.message;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import gslib.openpgp;
+import gslib.openpgp.armor;
+import gslib.openpgp.keyring;
+import gslib.openpgp.keygen;
+import gslib.openpgp.message;
 
 fn check(what: const u8[:], e: i64) {
     guard e == openpgp::OK else { abort(str(what, ": ", openpgp::error_text(e))); }

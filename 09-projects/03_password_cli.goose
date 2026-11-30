@@ -16,12 +16,13 @@
 import std;
 import os;
 import base64;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.argon2;
-import gslib.crypto.bignum.bcrypt;
-import gslib.crypto.bignum.ct;
-import gslib.entropy;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.argon2;
+import crypto.bignum.bcrypt;
+import crypto.bignum.ct;
+import crypto.entropy;
 
 let BCRYPT_COST: i64 = 6;
 let ARGON2_T:    i64 = 2;        // passes over memory

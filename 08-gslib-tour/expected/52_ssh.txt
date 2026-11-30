@@ -1,7 +1,7 @@
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO2t6yPfYJXAUGtCsmXLAPKpmX9FDK2YFhSSOZn1tptF test ed25519
 SHA256:7lbJSVOEH96CVqFePuBv3GVmhyhPyGcVeCwHN5Fu6gw  (ssh-keygen -l agrees: true)
 signature blob 83 bytes, ...47ec683288dbd00c
-  same as Go's (gslib ssh/test/vectors/keys.txt): true
+  same as Go's (goose-crypto ssh/test/vectors/keys.txt): true
 connected: mlkem768x25519-sha256, aes128-gcm@openssh.com, host key ssh-ed25519
 stdout: you ran: uname -a
 exit status 0

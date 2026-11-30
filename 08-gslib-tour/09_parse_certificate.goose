@@ -11,10 +11,11 @@
 //
 //   goose run 08-gslib-tour/09_parse_certificate.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
 
 fn date(t: i64) -> u8[>..] {
     let y, m, d = asn1::civil_from_days(t / 86400);

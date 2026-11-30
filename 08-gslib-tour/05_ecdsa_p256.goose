@@ -8,9 +8,10 @@
 //
 //   goose run 08-gslib-tour/05_ecdsa_p256.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.ec;
 
 fn demo(name: const u8[:], c: const bignum::Curve&) {
     let sk, pk = bignum::ec_keypair(c);

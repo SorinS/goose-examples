@@ -14,11 +14,12 @@
 //   goose run 08-gslib-tour/65_est.goose
 import std;
 import base64;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.est;
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.create;
 
 let NOW: i64 = 1800000000;
 let ENROLL = "/.well-known/est/simpleenroll";

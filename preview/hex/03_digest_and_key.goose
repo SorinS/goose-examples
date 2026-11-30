@@ -1,4 +1,4 @@
-// Digests and keys as hex: std's `hex` with gslib's crypto.
+// Digests and keys as hex: std's `hex` with goose-crypto's SHA-256.
 //
 // Teaches: print a SHA-256 digest with hex::to_str and check it against
 // a published value; show a key with hex::encode_ct, which takes the same
@@ -12,9 +12,10 @@
 
 import std;
 import hex;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.sha256;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.sha256;
 
 // FIPS 180-2's SHA-256("abc").
 let ABC = "BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD";

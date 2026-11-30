@@ -1,22 +1,23 @@
 // Signers: a key held elsewhere (a TPM, an HSM, a PKCS #11 token) signing
 // a certificate, with gslib never seeing the private key.
 //
-// Everything in gslib that signs (X.509 certificates and CSRs, CMS, TLS
-// and SSH handshakes, JWS and JWT, HTTP) takes the signature from a
-// *signer*: a block given the key, the algorithm, the hash and the bytes
-// to sign. The key it is given is a stand-in made from the public key
+// Everything in gslib and goose-crypto that signs (X.509 certificates and
+// CSRs, CMS, TLS and SSH handshakes, JWS and JWT, HTTP) takes the signature
+// from a *signer*: a block given the key, the algorithm, the hash and the
+// bytes to sign. The key it is given is a stand-in made from the public key
 // alone (`x509::external_key`); the block does the signing wherever the
 // real key lives. Here the "token" is a key in a global this program only
-// touches inside the block, and it counts what it signs. The certificate
-// it signs is self-signed, so its signature is checked with the public
-// key in it, as anyone holding just the certificate would check it.
+// touches inside the block, and it counts what it signs. The certificate it
+// signs is self-signed, so its signature is checked with the public key in
+// it, as anyone holding just the certificate would check it.
 //
 //   goose run 08-gslib-tour/28_signer.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.create;
 
 // The token: its key never leaves it.
 var TOKEN_KEY = x509::generate_key(x509::KEY_EC_P256);

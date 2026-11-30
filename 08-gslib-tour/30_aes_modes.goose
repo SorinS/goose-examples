@@ -11,16 +11,17 @@
 // CBC-MAC into an AEAD, like GCM (02), and refuses a changed message.
 // The modes work in place on a `var` buffer, with a key that `aes_init`
 // expands once. The CTR vector is SP 800-38A's F.5.1 (checked with
-// openssl); the others are in gslib's tests.
+// openssl); the others are in goose-crypto's tests.
 //
 //   goose run 08-gslib-tour/30_aes_modes.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.modes;
-import gslib.crypto.bignum.cmac;
-import gslib.crypto.bignum.ccm;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.modes;
+import crypto.bignum.cmac;
+import crypto.bignum.ccm;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

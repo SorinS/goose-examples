@@ -1,17 +1,18 @@
 // ChaCha20-Poly1305: the other AEAD, and a counter as the nonce.
 //
 // The interface is the same shape as AES-GCM (seal, then open -> plaintext,
-// ok), which is how gslib's ciphers all read. ChaCha20 is fast without AES
-// hardware. Its 12-byte nonce must never repeat under one key, and the
-// simplest way to guarantee that for a stream of records is a counter that
-// both sides keep, as TLS does.
+// ok), which is how goose-crypto's ciphers all read. ChaCha20 is fast
+// without AES hardware. Its 12-byte nonce must never repeat under one key,
+// and the simplest way to guarantee that for a stream of records is a
+// counter that both sides keep, as TLS does.
 //
 //   goose run 08-gslib-tour/03_chacha20_poly1305.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.chacha20;
-import gslib.entropy;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.chacha20;
+import crypto.entropy;
 
 // A 12-byte nonce holding a 64-bit record number, big-endian.
 fn counter_nonce(n: u64) -> u8[12] {

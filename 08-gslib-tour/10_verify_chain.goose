@@ -10,12 +10,13 @@
 //   goose run 08-gslib-tour/10_verify_chain.goose
 import std;
 import os;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.x509;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.verify;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.x509;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.verify;
 
 let DAY: i64 = 86400;
 

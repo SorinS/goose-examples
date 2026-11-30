@@ -2,21 +2,22 @@
 // test and a toy RSA done by hand with modpow and modinv.
 //
 // Public-key cryptography is arithmetic on numbers hundreds of digits
-// long, and `bignum::BigInt` is gslib's integer of any size. Goose has no
-// operator overloading, so arithmetic is named functions (`add`, `mul`,
-// `divmod`, `modpow`), and `==` does not apply: compare with `eq` or
-// `cmp`. A result is built in place where it is stored, so `x = add(x,
-// y)` would overwrite its own input and does not compile; write
-// `add_to(x, y)` or `let t = add(x, y); x = copy(t);`. BigInt takes time
-// that depends on the values, so it is for public numbers and exercises
-// like these; gslib's RSA and curves do their secret work in constant time
-// with other code. The RSA here has no padding and tiny primes: it shows
-// the mathematics only.
+// long, and `bignum::BigInt` is goose-crypto's integer of any size. Goose
+// has no operator overloading, so arithmetic is named functions (`add`,
+// `mul`, `divmod`, `modpow`), and `==` does not apply: compare with `eq` or
+// `cmp`. A result is built in place where it is stored, so `x = add(x, y)`
+// would overwrite its own input and does not compile; write `add_to(x, y)`
+// or `let t = add(x, y); x = copy(t);`. BigInt takes time that depends on
+// the values, so it is for public numbers and exercises like these;
+// goose-crypto's RSA and curves do their secret work in constant time with
+// other code. The RSA here has no padding and tiny primes: it shows the
+// mathematics only.
 //
 //   goose run 08-gslib-tour/38_big_integers.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
 
 fn mersenne(p: i64) -> bignum::BigInt { bignum::sub(bignum::pow(bignum::big(2), p as u64), bignum::one()) }
 

@@ -9,11 +9,12 @@
 //
 //   goose run 08-gslib-tour/06_x25519.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x25519;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.ct;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.x25519;
+import crypto.bignum.hmac;
+import crypto.bignum.ct;
 
 fn main() {
     let alice_sk, alice_pk = bignum::x25519_keypair();

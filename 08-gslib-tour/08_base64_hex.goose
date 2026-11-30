@@ -4,7 +4,7 @@
 // decoder returns whether its input was valid, so bad input is a value,
 // not a crash. Standard base64 is in Goose's stdlib (`base64::`);
 // base64url without padding, as JOSE and WebAuthn use it, is in gslib's
-// `jwx`; PEM (base64 between BEGIN/END lines) is in gslib's `asn1`; hex
+// `jwx`; PEM (base64 between BEGIN/END lines) is in goose-crypto's `asn1`; hex
 // is gslib's `hex`, as Go's encoding/hex: lowercase or uppercase, a
 // constant-time encoder for secrets, a strict decoder, and `hexdump -C`'s
 // layout. `print` of a `u8` array writes the raw bytes, so show bytes as
@@ -13,9 +13,10 @@
 //   goose run 08-gslib-tour/08_base64_hex.goose
 import std;
 import base64;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.jwx;
-import gslib.encoding.asn1;
+import crypto.asn1;
 import gslib.encoding.hex;
 
 fn main() {

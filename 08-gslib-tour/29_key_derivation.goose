@@ -11,11 +11,12 @@
 //
 //   goose run 08-gslib-tour/29_key_derivation.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.kdf;
-import gslib.crypto.bignum.argon2;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.hmac;
+import crypto.bignum.kdf;
+import crypto.bignum.argon2;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

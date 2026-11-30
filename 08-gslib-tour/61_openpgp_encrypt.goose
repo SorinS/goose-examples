@@ -14,12 +14,13 @@
 //
 //   goose run 08-gslib-tour/61_openpgp_encrypt.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.openpgp;
-import gslib.crypto.openpgp.key;
-import gslib.crypto.openpgp.keyring;
-import gslib.crypto.openpgp.keygen;
-import gslib.crypto.openpgp.message;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import gslib.openpgp;
+import gslib.openpgp.key;
+import gslib.openpgp.keyring;
+import gslib.openpgp.keygen;
+import gslib.openpgp.message;
 
 // RFC 9580 Appendix A.4: the v6 sample secret key (unprotected).
 let SECRET = """

@@ -12,7 +12,8 @@
 //
 //   goose run 08-gslib-tour/44_regex.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.regex;
 
 fn main() {

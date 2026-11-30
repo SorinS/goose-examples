@@ -9,19 +9,20 @@
 // one message differ); `mldsa_sign_deterministic` leaves it out, which
 // is what makes the known answer below repeatable: openssl's public key
 // and signature for a fixed seed, compared through their SHA-256 (from
-// gslib's tests). A context string (up to 255 bytes) binds a signature to
-// one use. SLH-DSA (once SPHINCS+) rests on nothing but a hash function,
-// the most conservative choice, and pays for it in size and speed; the
-// "f" (fast) sets sign in a fraction of a second, the "s" (small) ones
-// take seconds.
+// goose-crypto's tests). A context string (up to 255 bytes) binds a
+// signature to one use. SLH-DSA (once SPHINCS+) rests on nothing but a hash
+// function, the most conservative choice, and pays for it in size and
+// speed; the "f" (fast) sets sign in a fraction of a second, the "s"
+// (small) ones take seconds.
 //
 //   goose run 08-gslib-tour/35_ml_dsa.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mldsa;
-import gslib.crypto.bignum.slhdsa;
-import gslib.crypto.bignum.sha256;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.mldsa;
+import crypto.bignum.slhdsa;
+import crypto.bignum.sha256;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

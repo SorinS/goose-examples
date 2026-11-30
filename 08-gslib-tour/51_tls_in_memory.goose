@@ -1,24 +1,25 @@
 // TLS 1.3 in memory: a client and a server in one process, passing bytes.
 //
-// gslib's TLS does no I/O. `client_feed` and `server_feed` take the bytes
-// that arrived and append what must be sent; the program decides how they
-// travel. Here `pump` just hands each side's output to the other, so the
-// whole handshake runs without a socket (11_tls_client puts the same
+// goose-crypto's TLS does no I/O. `client_feed` and `server_feed` take the
+// bytes that arrived and append what must be sent; the program decides how
+// they travel. Here `pump` just hands each side's output to the other, so
+// the whole handshake runs without a socket (11_tls_client puts the same
 // state machine on a TCP connection). A root CA and a certificate for
 // example.com are made with x509; the client trusts only that root, and a
 // client expecting another host name refuses the same certificate with an
 // alert, `c.error` saying why. The default key exchange is the hybrid
-// post-quantum X25519MLKEM768; a client offering only X25519 gets that.
-// A fixed clock (`cfg.now`) keeps the certificate check reproducible.
+// post-quantum X25519MLKEM768; a client offering only X25519 gets that. A
+// fixed clock (`cfg.now`) keeps the certificate check reproducible.
 //
 //   goose run 08-gslib-tour/51_tls_in_memory.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.tls;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.x509;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.keys;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.tls;
+import crypto.tls.handshake;
+import crypto.x509;
+import crypto.x509.create;
+import crypto.x509.keys;
 
 let NOW: i64 = 1800000000;
 

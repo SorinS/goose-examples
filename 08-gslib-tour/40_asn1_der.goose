@@ -3,7 +3,7 @@
 // Certificates, keys, CMS and Kerberos are all ASN.1 written in DER: each
 // value is a tag, a length and the content, and a SEQUENCE's content is
 // just more of them. DER allows exactly one encoding of every value, which
-// is what lets a signature cover the bytes. gslib's asn1 writes into a
+// is what lets a signature cover the bytes. goose-crypto's asn1 writes into a
 // `u8[>..]` (build a SEQUENCE's content in its own buffer, then wrap it)
 // and reads without copying: `parse` gives a `Tlv` of offsets into your
 // buffer, `children_of` the fields, and the typed readers decode one when
@@ -12,8 +12,9 @@
 //
 //   goose run 08-gslib-tour/40_asn1_der.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.encoding.asn1;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.asn1;
 import gslib.encoding.hex;
 
 fn main() {

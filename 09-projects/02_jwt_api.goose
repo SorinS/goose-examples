@@ -20,11 +20,12 @@
 import std;
 import os;
 import json;
-import gslib from "SorinS/gslib@v0.9.5";
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
 import gslib.net.http;
 import gslib.net.http.conn1;
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.bcrypt;
+import crypto.bignum;
+import crypto.bignum.bcrypt;
 import gslib.jwx;
 import gslib.jwx.jwa;
 import gslib.jwx.jwk;

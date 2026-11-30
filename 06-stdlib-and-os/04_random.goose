@@ -7,7 +7,7 @@
 //
 // Neither is for cryptography. rng is predictable from its output, and
 // random_seed() is only a seed. For keys, nonces and salts use a CSPRNG,
-// such as gslib's crypto (see 08-gslib-tour).
+// such as goose-crypto's entropy (see 08-gslib-tour).
 //
 //   goose run 06-stdlib-and-os/04_random.goose
 

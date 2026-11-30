@@ -1,23 +1,24 @@
 // SSH: an OpenSSH key file read, then a client and server in one process.
 //
-// The key is a fixed Ed25519 key from gslib's tests, as ssh-keygen wrote
-// it, so its public line, its fingerprint and even its signature print the
-// same every run (Ed25519 signatures are deterministic: this one matches
-// Go's x/crypto/ssh byte for byte). The same key then logs in to a server
-// that lists it in authorized_keys. Like gslib's TLS, the SSH connection
-// does no I/O: `client_feed` and `server_feed` take the bytes the other side
-// sent, return bytes to send and a stream of events (channel opened, data,
-// exit status) that the application walks with `next_event`. The client
-// checks the server's host key against a known_hosts line, then runs a
-// command that the server's "application" answers.
+// The key is a fixed Ed25519 key from goose-crypto's tests, as ssh-keygen
+// wrote it, so its public line, its fingerprint and even its signature
+// print the same every run (Ed25519 signatures are deterministic: this one
+// matches Go's x/crypto/ssh byte for byte). The same key then logs in to a
+// server that lists it in authorized_keys. Like goose-crypto's TLS, the SSH
+// connection does no I/O: `client_feed` and `server_feed` take the bytes
+// the other side sent, return bytes to send and a stream of events (channel
+// opened, data, exit status) that the application walks with `next_event`.
+// The client checks the server's host key against a known_hosts line, then
+// runs a command that the server's "application" answers.
 //
 //   goose run 08-gslib-tour/52_ssh.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.conn;
-import gslib.crypto.x509;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.ssh;
+import crypto.ssh.keys;
+import crypto.ssh.conn;
+import crypto.x509;
 import gslib.encoding.hex;
 
 let KEY = """
@@ -73,7 +74,7 @@ fn run() {
     print(fp, "  (ssh-keygen -l agrees: ", fp == "SHA256:7lbJSVOEH96CVqFePuBv3GVmhyhPyGcVeCwHN5Fu6gw", ")");
     let sig, oks = ssh::sign(user, ssh::SIG_ED25519, "the data signed for ssh.keys' tests");
     print("signature blob ", sig.len, " bytes, ...", hex::to_str(sig[sig.len - 8..]));
-    print("  same as Go's (gslib ssh/test/vectors/keys.txt): ", oks && hex::to_str(sig) == GO_SIG);
+    print("  same as Go's (goose-crypto ssh/test/vectors/keys.txt): ", oks && hex::to_str(sig) == GO_SIG);
 
     let host = ssh::generate_key(x509::KEY_ED25519);
     var sc = ssh::server_config();

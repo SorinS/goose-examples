@@ -9,9 +9,10 @@
 //
 //   goose run 08-gslib-tour/04_ed25519.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ed25519;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.ed25519;
 
 fn main() {
     let seed, pk = bignum::ed25519_keypair();

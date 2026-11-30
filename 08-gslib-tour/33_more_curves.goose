@@ -12,15 +12,16 @@
 // repeated nonce (as one did for the PlayStation 3's signing key). The
 // hash comes with the curve: SHA-256 on brainpoolP256r1, SHA-384 on
 // P-384, SHA-512 on P-521. The P-521 vector
-// is from gslib's tests (made by a Python transcription of RFC 6979,
+// is from goose-crypto's tests (made by a Python transcription of RFC 6979,
 // checked with openssl); the Brainpool ones are RFC 7027's ECDH example
 // and an RFC 6979 signature from the same tests.
 //
 //   goose run 08-gslib-tour/33_more_curves.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.ec;
 import gslib.encoding.hex;
 
 fn unhex(s: const u8[:]) -> u8[>..] {

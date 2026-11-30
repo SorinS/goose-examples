@@ -15,13 +15,14 @@
 //
 //   goose run 08-gslib-tour/47_cms_signed.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.x509;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.verify;
-import gslib.crypto.x509.cms;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.x509;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.verify;
+import crypto.x509.cms;
 
 let NOW: i64 = 1800000000;   // 2027-01-15 08:00 UTC
 

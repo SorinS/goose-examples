@@ -1,6 +1,7 @@
 // Hashing and HMAC: one-shot and streaming digests, then a keyed MAC.
 //
-// gslib's crypto lives in the `bignum` namespace. A digest comes back as a
+// The cryptography gslib is built on, goose-crypto, lives in the `bignum`
+// namespace (`import crypto.bignum;`). A digest comes back as a
 // fixed-size byte array (`u8[32]` for SHA-256), so it can be compared,
 // sliced like any other array, and shown with gslib's `hex::to_str`
 // (`print` of a byte array writes the raw bytes). Streaming hashes keep their
@@ -10,13 +11,14 @@
 //
 //   goose run 08-gslib-tour/01_hashing_hmac.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.sha256;
-import gslib.crypto.bignum.sha3;
-import gslib.crypto.bignum.blake2;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.ct;
+import gslib from "SorinS/gslib@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.bignum;
+import crypto.bignum.sha256;
+import crypto.bignum.sha3;
+import crypto.bignum.blake2;
+import crypto.bignum.hmac;
+import crypto.bignum.ct;
 import gslib.encoding.hex;
 
 fn main() {
