@@ -243,8 +243,6 @@ only build them.
 - `51_tls_in_memory.goose`: a TLS 1.3 client and server in one process, with the post-quantum X25519MLKEM768 group and with X25519; a wrong host name refused.
 - `52_ssh.goose`: an OpenSSH key, its fingerprint as ssh-keygen prints it and a signature as Go makes it; then an SSH login and command in memory.
 - `53_http_messages.goose`: URLs parsed and resolved, an HTTP/1.1 request written and parsed (header injection and request smuggling refused), HPACK on RFC 7541's examples.
-- `54_websocket.goose`: a WebSocket handshake, messages, ping and close in memory, against RFC 6455's own bytes.
-- `55_quic.goose`: QUIC's Initial keys (RFC 9001), then a client and server in memory: a handshake, a stream and an HTTP/3 GET.
 - `56_ldap.goose`: LDAP distinguished names, filters to BER and back, a filter-injection attempt escaped, a SearchRequest as go-ldap writes it.
 - `57_dns_offline.goose`: DNS messages packed and printed as dig does, a zone file read, and DNSSEC signing and DS records on RFC 8080's Ed25519 example.
 - `58_jwe_jwk.goose`: JWK thumbprints (RFC 7638, RFC 8037), RFC 7520's encrypted token opened, ECDH-ES to an X25519 key; wrong keys refused.
