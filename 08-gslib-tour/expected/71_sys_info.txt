@@ -1,0 +1,11 @@
+a host name: true; CPUs: true; a page is a power of two: true
+memory available <= total: true
+this process is listed, with its parent: true
+current user found again by uid: true
+an unknown user: is_not_exist true
+stat: a regular file true, 12 bytes, owner-only true
+made again: is_exist true
+a second exclusive lock: is_would_block true
+after unlocking: true
+gone: is_not_exist true
+SIGUSR1 came back as a value: true

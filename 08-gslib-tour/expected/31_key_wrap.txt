@@ -1,0 +1,13 @@
+kw  1fa68b0a8112b447aef34bd8fb5a7b829d3e862371d2cfe5
+  RFC 3394 §4.1: true
+kw  28c9f404c4b810f4cbccb35cfb87f8263f5786e2d80ed326cbc7f0e71a99f43bfb988b9b7a02dd21
+  RFC 3394 §4.6: true
+  unwrapped: true
+kw of a 20-byte key: false
+kwp 138bdeaa9b8fa7fc61f97742e72248ee5ae6ae5360d1ae6a5f54f373fa543b6a
+  RFC 5649 §6, 20 bytes: true
+kwp afbeb0f07dfbf5419200f2ccb50bb24f
+  RFC 5649 §6, 7 bytes: true
+tampered wrap unwrapped: false (0 bytes back)
+wrong KEK unwrapped: false (0 bytes back)
+truncated kwp unwrapped: false

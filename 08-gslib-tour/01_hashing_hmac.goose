@@ -2,7 +2,8 @@
 //
 // gslib's crypto lives in the `bignum` namespace. A digest comes back as a
 // fixed-size byte array (`u8[32]` for SHA-256), so it can be compared,
-// sliced and printed like any other array. Streaming hashes keep their
+// sliced like any other array, and shown with gslib's `hex::to_str`
+// (`print` of a byte array writes the raw bytes). Streaming hashes keep their
 // state in a struct you feed piece by piece. HMAC tags are compared with
 // `ct_eq_bytes`, in constant time, never with `==`, which stops at the
 // first differing byte and so leaks where it was.
@@ -16,21 +17,16 @@ import gslib.crypto.bignum.sha3;
 import gslib.crypto.bignum.blake2;
 import gslib.crypto.bignum.hmac;
 import gslib.crypto.bignum.ct;
-
-fn hex(b: const u8[:]) -> u8[>..] {
-    var out: u8[>..] = [];
-    for x in b { format_uint(out, x, 16, 2, '0'); }
-    return out;
-}
+import gslib.encoding.hex;
 
 fn main() {
     let msg = "The quick brown fox jumps over the lazy dog";
 
     // One shot. These are the well-known answers for this sentence.
     let d = bignum::sha256(msg);
-    print("sha256      ", hex(d));
-    print("sha3-256    ", hex(bignum::sha3(256, msg)));
-    print("blake2b-256 ", hex(bignum::blake2b(msg, 32)));
+    print("sha256      ", hex::to_str(d));
+    print("sha3-256    ", hex::to_str(bignum::sha3(256, msg)));
+    print("blake2b-256 ", hex::to_str(bignum::blake2b(msg, 32)));
 
     // Streaming: the same digest, fed in two pieces.
     var s = bignum::sha256_init();
@@ -40,7 +36,7 @@ fn main() {
 
     // HMAC-SHA256, RFC 4231 test case 2.
     let tag = bignum::hmac_sha256("Jefe", "what do ya want for nothing?");
-    print("hmac-sha256 ", hex(tag));
+    print("hmac-sha256 ", hex::to_str(tag));
 
     // Checking a tag: recompute it and compare in constant time.
     let key = "a key shared by sender and receiver";

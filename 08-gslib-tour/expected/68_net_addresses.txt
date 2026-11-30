@@ -1,0 +1,32 @@
+2001:DB8::1 -> 2001:db8::1
+2001:db8:0:0:1:0:0:1 -> 2001:db8::1:0:0:1
+2001:db8:0:0:0:1:0:0 -> 2001:db8::1:0:0
+0001:0db8::0010 -> 1:db8::10
+0:0:0:0:0:0:0:0 -> ::
+300.1.1.1 -> not an address
+1.2.3.04 -> not an address
+
+classes:
+  127.0.0.1: IPv4, loopback
+  ::1: IPv6, loopback
+  10.1.2.3: IPv4, private
+  fd00::7: IPv6, private
+  169.254.0.9: IPv4, link-local
+  fe80::1%eth0: IPv6, link-local
+  8.8.8.8: IPv4, global
+  2001:4860::8888: IPv6, global
+  ::ffff:10.0.0.1: IPv6, private
+
+allow list: two IPv4 networks and 2001:db8:a000::/36
+  10.20.30.40 allowed
+  192.169.0.1 refused
+  2001:db8:a123::5 allowed
+  2001:db8:b000::5 refused
+  ::ffff:10.0.0.1 refused
+
+[2001:db8::1]:8443 -> address 2001:db8::1, port 8443
+split example.com:443 -> example.com and 443
+join 2001:db8::1 and 443 -> [2001:db8::1]:443
+Bücher.example -> xn--bcher-kva.example
+www.münchen.de -> www.xn--mnchen-3ya.de
+plain.Example -> plain.Example

@@ -1,0 +1,5 @@
+PKCSReq: transactionID of 64 hex digits, the SHA-256 of our public key
+CertRep: ok
+  a certificate for our key: true, CN=device-0042,O=Example, issued by CN=Example SCEP CA,O=Example
+  chains to the CA: ok
+wrong password: the CA refused the request, badRequest

@@ -1,0 +1,15 @@
+recipient public key 3948cfe0ad1ddb695d780e59077195da6c56506b027329794ab02bca80815c4d
+  RFC 9180 A.1: true
+enc 37fda3567bdbd628e88668c3c8d7e97d1d1253b6d4ea6d44c150f741f1bf4431
+  RFC 9180 A.1: true
+seal 0 f938558b5d72f1a23810b4be2ab4f843...
+  RFC 9180 A.1: true
+seal 1, same plaintext, next nonce af2d7e9ac9ae7e270f46ba1f975be53c...
+  RFC 9180 A.1: true
+open seal 1 first: false
+open in order: true "Beauty is truth, truth beauty"
+export e9e43065102c3836401bed8c3c3c75ae46be1639869391d62c61f1ec7af54931
+  RFC 9180 A.1: true
+  recipient's equal: true
+opened under another info: false
+X-Wing: public key 1216 bytes, sealed 1153 bytes, opened true "quantum-safe note"

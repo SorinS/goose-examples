@@ -1,0 +1,10 @@
+hkdf     3cb25f25faacd57a90434f64d0362f2a2d2d0a90cf1a5a4c5db02d56ecc4c5bf34007208d5b887185865
+  RFC 5869 A.1: true
+pbkdf2   4b007901b765489abead49d926f721d065a429c1
+  RFC 6070: true
+scrypt   fdbabe1c9d3472007856e7190d01e9fe7c6ad7cbc8237830e77376634b373162...
+  RFC 7914 §12: true
+  N = 1000 accepted: false
+argon2id 0d640df58d78766c08c037a34a8b53c9d01ef0452d75b65eb52520e96b01e659
+  RFC 9106 §5.3: true
+same password, two salts, same key: false

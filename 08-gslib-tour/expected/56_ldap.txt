@@ -1,0 +1,13 @@
+4 RDNs; first value "Smith, John"; normal form cn=Smith\, John+uid=jsmith,ou=R\+D,dc=example,dc=com
+built safely: cn=\ \#1 Fan\, \"Joe\"\ ,ou=People,dc=example,dc=com
+equal false, equal ignoring case true, under dc=example,dc=com true
+refused "cn=a,": DN ended with incomplete type, value pair
+(cn=alice)
+  13 bytes of BER, a30b0402636e0405616c696365, back to text: true
+(&(objectClass=person)(|(cn=Ali*)(mail=*@example.com))(!(employeeType=contractor)))
+  94 bytes of BER, a05ca315040b6f626a656374436c6173..., back to text: true
+a user's "*)(uid=*" escaped: (cn=\2a\29\28uid=\2a)
+refused "(cn=alice": ldap: unexpected end of filter
+SearchRequest 30360201016331041164633d6578616d706c652c64633d636f6d0a01020a0100020100020100010100870b6f626a656374436c6173733000
+  as go-ldap writes it (gslib's net/ldap/test/vectors/goldap.txt): true
+  message 1, base dc=example,dc=com, scope 2 (subtree), filter (objectClass=*)

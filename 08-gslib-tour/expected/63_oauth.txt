@@ -1,0 +1,12 @@
+PKCE S256 E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM
+  RFC 7636 App. B: true
+send the user to:
+  https://login.example.test/authorize?response_type=code&client_id=native-app&redirect_uri=http%3A%2F%2F127.0.0.1%3A8400%2Fcallback&scope=openid+email&state=af0ifjsldkj&nonce=n-0S6_WzA2Mj&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM&code_challenge_method=S256
+code: SplxlOBeZQQYbYS6WxSbIA (ok)
+another state: the state in the redirect is not the request's
+token response: Bearer, expires at now + 3600 s, ID token 408 bytes
+ID token: ok, sub alice, email alice@example.test
+  for another login: the nonce is not the request's
+  with another access token: at_hash does not match the access token
+  at another client: the token is not for this audience
+  an hour later: the token has expired

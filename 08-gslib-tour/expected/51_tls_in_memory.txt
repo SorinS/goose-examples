@@ -1,0 +1,10 @@
+defaults (0x11ec = X25519MLKEM768, 0x1301 = TLS_AES_128_GCM_SHA256):
+  version 0x0304, suite 0x1301, group 0x11ec, verified true
+  server read 18 bytes, client read "hello"
+  server saw close_notify: true
+client offering X25519 only (0x001d):
+  version 0x0304, suite 0x1301, group 0x001d, verified true
+  server read 18 bytes, client read "hello"
+  server saw close_notify: true
+client expecting www.example.org:
+  refused with alert 42: host name does not match

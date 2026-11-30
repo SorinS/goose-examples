@@ -1,0 +1,10 @@
+ML-DSA-65: seed 32 bytes, public key 1952, signature 3309
+  openssl's public key: true
+  signature 23ebd2373f8c8a320dfda65599b9c338...
+  openssl's signature: true
+hedged: signatures differ true, both verify true
+  another message verifies: false
+  context "firmware": verifies true, as "email" false, with none false
+SLH-DSA-SHA2-128f: public key 32 bytes, signature 17088
+  verifies true, another message false
+SLH-DSA-SHA2-128s: signature 7856 bytes, slower to make

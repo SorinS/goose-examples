@@ -1,0 +1,4 @@
+32-byte key: all zero false, same as a second draw false
+16-byte salt: drawn true
+8192 bytes: 256 of 256 byte values seen
+key from rng { 12345 }: 22341e2d81561f6e7ade2f61c3e0f864 (every time)

@@ -1,0 +1,11 @@
+RFC 9580 A.4 key CB186C4F0609A697E4D52DFA6C722B0C1F1E27C18A56708F6525EC27BAD9ACC9
+  subkey 12C83F1E706F6308FE151A417743A1F033790E93E9978488D1DB378DA9930885 (cv25519)
+  A.3's fingerprints: true
+to Bob's key, read by Bob:        "Meet me at noon.\n"
+read with his public key only:    openpgp: no key matches
+read by Eve's key:                openpgp: no key matches
+gpg's, right passphrase:          "Hello, world!\nSecond line.\n"
+gpg's, wrong passphrase:          openpgp: wrong passphrase
+ours, right passphrase:           "The safe is behind the painting.\n"
+ours, wrong passphrase:           openpgp: wrong passphrase
+to mlkem768_x25519: "Harvest now, decrypt later? Not this one.\n"

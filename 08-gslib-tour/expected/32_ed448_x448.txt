@@ -1,0 +1,15 @@
+ed448 public key 43ba28f430cdff456ae531545f7ecd0a... (57 bytes)
+  RFC 8032 §7.4: true
+ed448 signature  26b8f91727bd62897af15e41eb43c377... (114 bytes)
+  RFC 8032 §7.4: true
+  verifies: true, on message 0x04: false
+with context     d4f8f6131770dd46f40867d6fd5d5055...
+  RFC 8032 §7.4: true
+  verifies under "foo": true, under no context: false, under "bar": false
+x448 Alice's public key 9b08f7cc31b7e3e67d22d5aea121074a...
+  RFC 7748 §6.2: true
+  Bob's too: true
+x448 shared secret 07fff4181ac6cc95ec1c16a94a0f74d1...
+  RFC 7748 §6.2: true
+  both sides agree: true
+all-zero peer key accepted: false

@@ -1,0 +1,9 @@
+request: 69 bytes, serial 0101, issuer name hash 8849b187d6a892088ec863373290061fe8bdd508
+response: produced 1800000000, this update 1799999940, next 1800086400
+good, signed by the CA: ok
+lost, signed by the CA: revoked
+  revoked at 1799996400, reason 1 (key compromise)
+good, checked two days on: expired
+good, by the delegated responder: ok
+good, by a server's key: extended key usage does not allow this
+good, by an impostor CA: unknown issuer

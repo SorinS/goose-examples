@@ -1,0 +1,16 @@
+thumbprint NzbLsXh8uDCcd-6MNwXF4W_7noWXFZAfHkxZsRGC9Xs
+  RFC 7638 §3.1: true
+http-01 at /.well-known/acme-challenge/evaGxfADs6pSRb2LAv9IZf17Dt3juxGJ-PCt92wr-oA
+  serves   evaGxfADs6pSRb2LAv9IZf17Dt3juxGJ-PCt92wr-oA.NzbLsXh8uDCcd-6MNwXF4W_7noWXFZAfHkxZsRGC9Xs
+dns-01  TXT at _acme-challenge.example.org
+  value   ZTRx1Ckl1-tM05o5zaizTTA0yUy5AGereMgSNWC6Ll8
+  as gslib's tests: true
+public key as account key: the account key cannot sign
+Ed25519 thumbprint kPrK_qmxVWaYVA9wwBF6Iuo3vVzz7TxHCTwXBygrS4k
+  RFC 8037 A.3: true
+  RFC 8037 A.4: true
+protected header {"alg":"EdDSA","jwk":{"crv":"Ed25519","kty":"OKP","x":"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo"},"nonce":"oFvnlFP1wIhRlYS2jTaXbA","url":"https://acme.example.org/new-account"}
+payload          {"termsOfServiceAgreed":true}
+signature        wFoWQDnFPDplf00F_eVpGQ... (64 bytes)
+server verifies: ok
+payload altered: jwx: signature verification failed

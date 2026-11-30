@@ -1,0 +1,28 @@
+query 40 bytes, reply 104 bytes:
+;; opcode: QUERY, status: NOERROR, id: 4660
+;; flags: qr aa rd; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; QUESTION SECTION:
+;example.org.	IN	 MX
+
+;; ANSWER SECTION:
+example.org.	3600	IN	MX	10 mail.example.org.
+
+;; ADDITIONAL SECTION:
+mail.example.org.	3600	IN	A	192.0.2.25
+
+zone: 6 records
+  example.org.	3600	IN	SOA	ns1.example.org. hostmaster.example.org. 2026112901 7200 3600 1209600 300
+  example.org.	3600	IN	NS	ns1.example.org.
+  example.org.	3600	IN	MX	10 mail.example.org.
+  ns1.example.org.	3600	IN	A	192.0.2.1
+  mail.example.org.	3600	IN	A	192.0.2.25
+  www.example.org.	300	IN	CNAME	example.org.
+
+DNSKEY key tag 3613
+example.com.	3600	IN	RRSIG	MX 15 2 3600 20150819220000 20150729220000 3613 example.com. oL9krJun7xfBOIWcGHi7mag5/hdZrKWw15jPGrHpjQeRAvTdszaPD+QLs3fx8A4M3e23mRZ9VrbpMngwcrqNAg==
+  RFC 8080 §6.1: true
+verify: ok, inside its validity period: true
+a changed RRset: dns: bad signature
+example.com.	3600	IN	DS	3613 15 2 3AA5AB37EFCE57F737FC1627013FEE07BDF241BD10F3B1964AB55C78E79A304B
+  RFC 8080 §6.1: true

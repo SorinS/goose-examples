@@ -1,0 +1,6 @@
+<order id="o1" total="42.00"><item qty="2"></item></order>
+both spellings canonicalize the same: true
+received: ok, Total 42.00
+Total changed: digest mismatch
+wrapped, the evil order as signed: signature not over the element
+the bare signature: ok, over o1; the evil Total signed: false

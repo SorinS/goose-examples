@@ -1,0 +1,11 @@
+request for CN=shop.example.com,O=Example\, Inc.,C=US, signature ok
+  DNS name shop.example.com
+  DNS name pay.example.com
+changed request: bad signature
+issued serial 1001 to CN=shop.example.com,O=Example\, Inc.,C=US, by CN=Example CA,O=Example
+chain for pay.example.com: ok
+CRL number 2, this update 1800086400, next 1800691200, from the CA: ok
+serial 1001 listed: true, reason 1 (key compromise is 1)
+status with CRL 1: ok
+status with CRL 2: revoked
+CRL 2 after its next update: expired

@@ -12,6 +12,8 @@ tests/expected/. Each example
 says how it is tested on a line of its header comment:
 
     // test: network      built and type-checked, never run (it needs the net)
+    // test: build        built and type-checked, never run (Windows only, a
+                          service, or hardware this machine may not have)
     // test: threads      built natively and run; `goose run` cannot do threads
     // test: varies       run, but its output is not compared (times, entropy)
     // test: exit=N       the program is expected to end with exit status N
@@ -20,7 +22,7 @@ With no `// test:` line an example is run four ways: `goose run` at -O0,
 -O2 and --debug, then built natively with `goose build` into
 build/<chapter>/<name> and that binary run. Every run's stdout must equal
 <chapter>/expected/<name>.txt; --update writes those files instead of
-comparing. Every example, network ones included, must build natively.
+comparing. Every example, network and build-only ones included, must build natively.
 
 Each run gets a fresh working directory under build/run/, so examples that
 write files never write into the source tree.
@@ -146,7 +148,7 @@ def test_one(goose, chapter, name, opts):
     exe = os.path.join(BUILD, chapter, name)
     expected_path = os.path.join(ROOT, chapter, "expected", f"{name}.txt")
     want_exit = int(mk.get("exit", "0") or 0)
-    compare = "varies" not in mk and "network" not in mk
+    compare = "varies" not in mk and "network" not in mk and "build" not in mk
     problems = []
     outputs = []
 
@@ -164,14 +166,15 @@ def test_one(goose, chapter, name, opts):
             problems.append("check failed")
             problems.extend("    " + t for t in err.strip().splitlines()[-8:])
         return rel, ("FAIL" if problems else "check"), problems
-    # Network examples: type-checked and built, never run.
-    if "network" in mk:
-        code, out, err, _ = run([goose, "check", src], ROOT)
+    # Network and build-only examples: type-checked and built, never run.
+    never_run = "network" in mk or "build" in mk
+    if never_run:
+        code, out, err, _ = run([goose, "check", src], ROOT, timeout=600)
         if code != 0:
             problems.append("check failed")
             problems.extend("    " + t for t in err.strip().splitlines()[-8:])
-    # Everything but threaded and network examples runs in-process too.
-    if "network" not in mk and "threads" not in mk and not opts.build_only:
+    # Everything but threaded, network and build-only examples runs in-process too.
+    if not never_run and "threads" not in mk and not opts.build_only:
         for flags in (["-O0"], ["-O2"], ["--debug"]):
             label = "run " + " ".join(flags)
             code, out, err, _ = run([goose, "run", *flags, src], fresh_dir(chapter, name, flags[0].strip("-")))
@@ -182,7 +185,7 @@ def test_one(goose, chapter, name, opts):
     if code != 0:
         problems.append("goose build failed")
         problems.extend("    " + t for t in (err + out).strip().splitlines()[-8:])
-    elif "network" not in mk and not opts.build_only:
+    elif not never_run and not opts.build_only:
         code, out, err, _ = run([exe], fresh_dir(chapter, name, "native"))
         check_run("native", code, out, err)
 
@@ -209,7 +212,7 @@ def test_one(goose, chapter, name, opts):
                             break
     if compare and len({o for _, o in outputs}) > 1 and not any("differs" in p for p in problems):
         problems.append("the runs printed different output")
-    kind = "network" if "network" in mk else "threads" if "threads" in mk else "run"
+    kind = "network" if "network" in mk else "build" if "build" in mk else "threads" if "threads" in mk else "run"
     return rel, ("FAIL" if problems else kind), problems
 
 
@@ -250,7 +253,7 @@ def main():
             if status == "FAIL":
                 failed.append(rel)
     passed = sum(v for k, v in counts.items() if k not in ("FAIL", "skip"))
-    detail = ", ".join(f"{counts[k]} {k}" for k in ("run", "threads", "network", "check") if k in counts)
+    detail = ", ".join(f"{counts[k]} {k}" for k in ("run", "threads", "network", "build", "check") if k in counts)
     print(f"\n{passed} passed ({detail}), {counts.get('FAIL', 0)} failed, {counts.get('skip', 0)} skipped"
           f"  ({time.time() - t0:.0f} s)")
     sys.exit(1 if failed else 0)

@@ -1,0 +1,14 @@
+https | Example.COM | 8443 | /docs/guide/intro.html | lang=en | install
+  ../api/ -> https://Example.COM:8443/docs/api/
+  ?lang=fr -> https://Example.COM:8443/docs/guide/intro.html?lang=fr
+  //cdn.example.com/x.js -> https://cdn.example.com/x.js
+  path segment: annual%20report%2FQ1.pdf
+a CR LF in a field value taken: false
+POST /v1/items HTTP/1.1
+Host: api.example.com
+Content-Length: 11
+parsed: POST /v1/items, 2 fields, body "{"count":3}"
+Content-Length with Transfer-Encoding: refused with 400
+HPACK:
+  828684418cf1e3c2e5f23a6ba0ab90f4ff  4 fields, table 57 bytes, as the RFC: true
+  828684be5886a8eb10649cbf  5 fields, table 110 bytes, as the RFC: true

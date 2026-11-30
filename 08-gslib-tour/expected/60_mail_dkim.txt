@@ -1,0 +1,49 @@
+brisbane._domainkey TXT: v=DKIM1; k=ed25519; p=11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=
+  RFC 8463 A.2: true
+DKIM-Signature: v=1; a=ed25519-sha256; c=relaxed/relaxed;
+ d=football.example.com; s=brisbane; t=1800000000; h=from:to:subject:date:
+ message-id:mime-version:content-type:from;
+ bh=YOyLBVHn8XUUcmQ9wDiAagDoBczI394tXMBEl3dsIQ4=; b=RmJPcMJK3jN78tcf+Jmxfj5Wpl
+ oPJT0Sbw0s0yIGa4NV7I32D1PIDkqxJa8B6wWpDbnmhB5C1wfwH2cZBbnGAg==
+Date: Fri, 15 Jan 2027 08:00:00 +0000
+From: "Joe SixPack" <joe@football.example.com>
+To: "Suzie Q" <suzie@shopping.example.net>
+Subject: =?UTF-8?q?Dinner_menu_=E2=98=95?=
+Message-ID: <menu-1@football.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary=example-mixed
+
+--example-mixed
+Content-Type: multipart/alternative;
+ boundary=example-alt
+
+--example-alt
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=UTF-8
+
+Menu attached.
+
+--example-alt
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<p>Menu <b>attached</b>.</p>
+
+--example-alt--
+
+--example-mixed
+Content-Disposition: attachment; filename=menu.txt
+Content-Transfer-Encoding: base64
+Content-Type: text/plain; name=menu.txt
+
+c291cApicmVhZAo=
+
+--example-mixed--
+
+verified:
+  dkim=pass header.d=football.example.com header.s=brisbane header.a=ed25519-sha256
+with "Menu attached." changed to "Menu attached!":
+  dkim=fail header.d=football.example.com header.s=brisbane header.a=ed25519-sha256 (body hash mismatch)
+RFC 8463 Appendix A's message:
+  dkim=pass header.d=football.example.com header.s=brisbane header.a=ed25519-sha256

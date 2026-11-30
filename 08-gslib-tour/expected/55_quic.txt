@@ -1,0 +1,7 @@
+client Initial key 1f369613dd76d5467730efcbe3b1a22d  RFC 9001 A.1: true
+the client's first datagram: 1200 bytes (a client pads its Initials)
+connected: true, ALPN h3
+stream 0: server read ping, client read pong, finished true
+server: GET /index
+client: 200 hello over HTTP/3, done true
+the server saw the close: code 0, "done"

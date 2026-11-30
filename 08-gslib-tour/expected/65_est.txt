@@ -1,0 +1,8 @@
+/cacerts: 200, CN=Example EST CA,O=Example
+/simpleenroll without credentials: 401
+/simpleenroll: 202, Retry-After: 30 (held for approval)
+/simpleenroll: 200, a certificate for our key: true
+  CN=device-0042, issued by CN=Example EST CA,O=Example
+  chain to the CA: ok
+  for another name: host name does not match
+  in 31 days: expired

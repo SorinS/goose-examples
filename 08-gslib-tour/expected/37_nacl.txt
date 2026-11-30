@@ -1,0 +1,12 @@
+secretbox 584254d73d3b646065f1bd6bcdb241a0... (31 -> 47 bytes)
+  Go's x/crypto: true
+  opened: true, with one bit changed: false
+box 19b3773f1fc07f226cb08b62969614c41644de63f9
+  Go's x/crypto: true
+  Bob opens it: true "e6BTf"
+  with one bit changed: false
+  Eve opens it: false, Bob believes Eve wrote it: false
+  shared keys equal: true
+sealed box 61b1396647acb55ed6484dfe3b6e4860... (53 bytes)
+  Go's x/crypto: true
+  fresh sealed box opened by Bob: true "an anonymous tip", by Eve: false

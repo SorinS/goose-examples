@@ -1,0 +1,10 @@
+RSA key 2011-04-29: 2048 bits, thumbprint NzbLsXh8uDCcd-6MNwXF4W_7noWXFZAfHkxZsRGC9Xs
+  RFC 7638 §3.1: true
+Ed25519 key, thumbprint kPrK_qmxVWaYVA9wwBF6Iuo3vVzz7TxHCTwXBygrS4k
+  RFC 8037 A.3: true
+public half: {"crv":"Ed25519","kty":"OKP","x":"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo"}
+RFC 7520 §5.8 opened: ok, "You can trust us to stick with you..."
+  with another key: jwx: decryption failed
+ECDH-ES+A256KW: 5 parts, Bob reads "meet at the usual place"
+  Eve's key: jwx: decryption failed
+dir + A128GCM, a byte changed: jwx: decryption failed

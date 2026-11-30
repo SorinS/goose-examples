@@ -4,8 +4,11 @@
 // decoder returns whether its input was valid, so bad input is a value,
 // not a crash. Standard base64 is in Goose's stdlib (`base64::`);
 // base64url without padding, as JOSE and WebAuthn use it, is in gslib's
-// `jwx`; PEM (base64 between BEGIN/END lines) is in gslib's `asn1`. Hex is
-// short enough to write yourself, with `format_uint` and `ascii::hex_value`.
+// `jwx`; PEM (base64 between BEGIN/END lines) is in gslib's `asn1`; hex
+// is gslib's `hex`, as Go's encoding/hex: lowercase or uppercase, a
+// constant-time encoder for secrets, a strict decoder, and `hexdump -C`'s
+// layout. `print` of a `u8` array writes the raw bytes, so show bytes as
+// hex.
 //
 //   goose run 08-gslib-tour/08_base64_hex.goose
 import std;
@@ -13,33 +16,24 @@ import base64;
 import gslib from "SorinS/gslib@v0.9.5";
 import gslib.jwx;
 import gslib.encoding.asn1;
-
-fn hex(b: const u8[:]) -> u8[>..] {
-    var out: u8[>..] = [];
-    for x in b { format_uint(out, x, 16, 2, '0'); }
-    return out;
-}
-
-fn unhex(s: const u8[:]) -> u8[>..], bool {
-    var out: u8[>..] = [];
-    if s.len % 2 != 0 { return out, false; }
-    for i in s.len / 2 {
-        let hi = ascii::hex_value(s[2 * i]);
-        let lo = ascii::hex_value(s[2 * i + 1]);
-        if hi < 0 || lo < 0 { return out, false; }
-        out.push((hi * 16 + lo) as u8);
-    }
-    return out, true;
-}
+import gslib.encoding.hex;
 
 fn main() {
     let data: u8[6] = [0xfb, 0xff, 0x00, 'g', 'o', 0x3e];
 
-    let h = hex(data);
-    let back, ok = unhex(h);
-    print("hex        ", h, " -> back ", ok && back == data);
-    let none, bad = unhex("zz");
-    print("hex \"zz\"   valid ", bad);
+    let h = hex::to_str(data);
+    var back: u8[>..] = [];
+    print("hex        ", h, " -> back ", hex::decode(back, h) && back == data);
+    var upper: u8[>..] = [];
+    hex::encode_upper(upper, data);
+    var key: u8[>..] = [];
+    hex::encode_ct(key, data);              // for keys: no table lookups chosen by the bytes
+    print("HEX        ", upper, ", constant-time ", key);
+    var none: u8[>..] = [];
+    print("hex \"zz\"   valid ", hex::decode(none, "zz"), ", \"0xab\" valid ", hex::decode(none, "0xab"));
+    var dump: u8[>..] = [];
+    hex::dump(dump, "bytes as hexdump -C shows them");
+    print(trim(dump));
 
     var b64: u8[>..] = [];
     base64::encode(b64, data);

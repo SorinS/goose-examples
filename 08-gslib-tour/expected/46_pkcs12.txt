@@ -1,0 +1,6 @@
+wrote a .p12 holding a P-256 key and one certificate
+read back: key the same true, certificate the same true
+certificate CN=alice@example.com,O=Example, serial 2A
+signature by the key verifies with the certificate: ok
+wrong password: bad signature
+one byte changed: bad signature

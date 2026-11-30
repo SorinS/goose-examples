@@ -10,12 +10,7 @@ import std;
 import gslib from "SorinS/gslib@v0.9.5";
 import gslib.krb5;
 import gslib.krb5.crypto;
-
-fn hex(b: const u8[:]) -> u8[>..] {
-    var out: u8[>..] = [];
-    for x in b { format_uint(out, x, 16, 2, '0'); }
-    return out;
-}
+import gslib.encoding.hex;
 
 fn fail(what: const u8[:], err: i64) {
     print("string_to_key: ", what, ": ", krb5::error_text(err));
@@ -27,10 +22,10 @@ fn main() {
     // PBKDF2 iterations (the parameter is the count, big-endian).
     let iter: u8[4] = [0, 0, 0x04, 0xb0];
     let rfc, e = krb5::string_to_key(krb5::ETYPE_AES256_CTS_HMAC_SHA1_96, "password", "ATHENA.MIT.EDUraeburn", iter);
-    guard e == krb5::OK && hex(rfc.value) == "55a6ac740ad17b4846941051e1e8b0a7548d93b0ab30a8bc3ff16280382b8c2a" else {
+    guard e == krb5::OK && hex::to_str(rfc.value) == "55a6ac740ad17b4846941051e1e8b0a7548d93b0ab30a8bc3ff16280382b8c2a" else {
         fail("RFC 3962 vector", e);
     }
-    print("RFC 3962 aes256 key at 1200 iterations: ", hex(rfc.value));
+    print("RFC 3962 aes256 key at 1200 iterations: ", hex::to_str(rfc.value));
 
     // alice@EXAMPLE.COM's keys: the default salt is the realm followed by
     // the name's components.

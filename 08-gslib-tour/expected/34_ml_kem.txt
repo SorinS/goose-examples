@@ -1,0 +1,8 @@
+ML-KEM-768: encapsulation key 1184 bytes, expanded private key 2400, ciphertext 1088, secret 32, seed 64
+key from the zero seed 254a797885c63b1440aa389c65340ef3...
+  openssl's key: true
+fresh key pair: seed 64 bytes, ek 1184 bytes
+ciphertext 1088 bytes; secrets equal: true
+changed ciphertext: decaps ok true, same secret false
+  and the same wrong secret each time: true
+short key accepted: false, short ciphertext accepted: false

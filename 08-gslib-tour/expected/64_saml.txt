@@ -1,0 +1,8 @@
+IdP got an AuthnRequest from https://sp.example.test/metadata, to answer at https://sp.example.test/acs
+SP: ok, NameID alice@example.test, assertion signed true
+  mail = alice@example.test
+  groups = staff
+  remember assertion until 2026-05-28T20:33:40Z
+staff changed to admins: the signature does not verify (the Assertion's signature: a Reference's digest does not match)
+signed assertion wrapped in a forged one: not signed (neither the Response nor the Assertion is signed)
+an hour later: expired (the bearer confirmation has expired)

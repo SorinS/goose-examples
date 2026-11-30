@@ -1,0 +1,11 @@
+EK policy        837197674484b3f81a90cc8d46a5d724fd52d76e06520b64f2a1da1b331469aa
+  TCG EK profile: true
+PCR 23 = 0       3c87a4b3fb85ebeea58c5fb36ac22d3f280cec27a9f6dd0fa23be9ce560deec8
+  swtpm's: true
+  and a PIN      57689d20acc2066a79fb75da85c049b4c332ffeeff1f84f67f8e6bd815b4c994
+Unseal with PIN  6ebf9cb1972ce3f9e641f7f3fe6454cf1c467cff2eb154a06d61abf7dce7a29c
+  swtpm's: true
+either one       373dda376254ced69b00666f72ea01a215b1781340808e3a3c32a59ebb9f2869
+quote: ok, PCR digest ab426cdf75ba8942445d4347d817a7689544817a02b70cce2705903ba603bfc2
+  with PCR 23 reported otherwise: PCR digest mismatch
+  replayed for another nonce: nonce (extraData) mismatch

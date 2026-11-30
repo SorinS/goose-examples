@@ -1,0 +1,13 @@
+text:    50001 bytes
+deflate: 4498 bytes, round trip true
+zlib:    4504 bytes, round trip true
+bzip2:   3002 bytes, round trip true
+xz:      4136 bytes, round trip true
+crc32("123456789")  cbf43926 check true
+adler32("Wikipedia") 11e60398 check true
+crc64("123456789")  995dc9bbdf1939fa check true
+zlib trailer is adler32(text): true
+zlib, trailer changed:    checksum mismatch
+bzip2, a byte flipped:    checksum mismatch
+xz, last 10 bytes cut:    unexpected end of input
+xz read as bzip2:         invalid header

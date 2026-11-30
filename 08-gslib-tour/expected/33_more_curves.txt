@@ -1,0 +1,11 @@
+P-521 signature 01561a69cb94cfb0e5f21c1b2c06d01d... (132 bytes, public key 133)
+  known answer: true
+  verifies: true, another message: false
+  ECDH with a fresh key pair agrees: true (66-byte secret)
+brainpoolP256r1 ECDH 89afc39d41d3b327814b80940b042590f96556ec91e6ae7939bce31f3a18bf2b
+  RFC 7027 A.1: true
+  a P-256 public key accepted: false
+brainpoolP256r1 signature 5d7f116f339aa12578ac2104842b0783...
+  known answer: true
+  verifies: true
+P-384: same signature twice true, verifies true (96 bytes)

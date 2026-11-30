@@ -1,0 +1,9 @@
+tar 3584 bytes (7 blocks), .tar.gz 193 bytes
+first header's magic: ustar
+5 0755 goose/staff 0 1800000000 notes/
+0 0644 goose/staff 29 1800000000 notes/todo.txt
+0 0755 goose/staff 20 1800000000 notes/run.sh
+notes/todo.txt holds:
+feed the geese
+fix the fence
+entry ../../etc/cron.d/job: insecure path, skipped

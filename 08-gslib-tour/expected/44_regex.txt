@@ -1,0 +1,15 @@
+date at 12..22
+  year 2026 month 01 day 05
+  year 2026 month 02 day 14
+name user_1: anchored true, unanchored true
+name 1user: anchored false, unanchored true
+name user-1: anchored false, unanchored true
+"ok\n" matches ^ok$: false
+\bcat\b: 2 of 4 cats
+dog, cats and concatenate; the dog.
+\B\w+ in "go fast": 1..2 4..7
+setting host = [example.com]
+setting port = [8080]
+setting mode = []
+without m: 0 settings
+regex: unclosed group at offset 4 in (\d+

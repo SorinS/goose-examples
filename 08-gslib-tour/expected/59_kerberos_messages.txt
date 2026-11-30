@@ -1,0 +1,10 @@
+keytab: 144 bytes, as MIT's ktutil wrote them: true
+KVNO Principal
+   1 testuser1@TEST.GOKRB5 (aes128-cts-hmac-sha1-96) 698c4df8e9f60e7eea5a21bf4526ad25
+   1 testuser1@TEST.GOKRB5 (aes256-cts-hmac-sha1-96) bbdc430aab7e2d4622a0b6951481453b0962e9db8e2f168942ad175cda6d9de9
+aes256 key for the latest kvno: OK, kvno 1
+kvno 7: krb5: no key for the principal, encryption type or key version
+AS-REQ 107 bytes: 6a693067a103020105a20302010aa45b3059a007030500fe...
+  as MIT's encoder test (krb5/test/vectors/mit_encodings.txt): true
+  decoded: message type 10, server hftsai/extra@ATHENA.MIT.EDU, nonce 42, 2 etypes
+  cut short: krb5: malformed message

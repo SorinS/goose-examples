@@ -1,0 +1,7 @@
+attached: ok, signed by CN=alice@example.com
+  content "Meeting moved to Thursday, 10:00.", signed at 1800000000
+detached: ok, signed by CN=alice@example.com
+detached, other text: bad signature
+content changed: bad signature
+trusting another CA: signature ok, but the signer's certificate: unknown issuer
+ML-DSA-65: ok, signed by CN=bob@example.com

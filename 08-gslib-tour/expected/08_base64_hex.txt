@@ -1,5 +1,8 @@
 hex        fbff00676f3e -> back true
-hex "zz"   valid false
+HEX        FBFF00676F3E, constant-time fbff00676f3e
+hex "zz"   valid false, "0xab" valid false
+00000000  62 79 74 65 73 20 61 73  20 68 65 78 64 75 6d 70  |bytes as hexdump|
+00000010  20 2d 43 20 73 68 6f 77  73 20 74 68 65 6d        | -C shows them|
 base64     +/8AZ28+ -> back true
 base64 "a!" valid false
 base64url  -_8AZ28- -> back true

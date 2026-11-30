@@ -1,0 +1,29 @@
+C_GenerateKey with CKM_AES_KEY_GEN:
+  CKA_CLASS = CKO_SECRET_KEY
+  CKA_KEY_TYPE = CKK_AES
+  CKA_VALUE_LEN = 32
+  CKA_TOKEN = true
+  CKA_SENSITIVE = true
+  CKA_EXTRACTABLE = false
+  CKA_ENCRYPT = true
+  CKA_DECRYPT = true
+  CKA_LABEL = "backup key"
+C_GenerateKeyPair with CKM_EC_KEY_PAIR_GEN, public:
+  CKA_ECDSA_PARAMS = 06082a8648ce3d030107 (the OID of P-256, in DER)
+  CKA_VERIFY = true
+  CKA_ID = "sig-1"
+  private:
+  CKA_SIGN = true
+  CKA_SENSITIVE = true
+  CKA_ID = "sig-1"
+read back from the template: CKA_ID "sig-1"
+  0x00001080 CKM_AES_KEY_GEN
+  0x00001087 CKM_AES_GCM
+  0x00001040 CKM_ECDSA_KEY_PAIR_GEN
+  0x00001044 CKM_ECDSA_SHA256
+  0x00000043 CKM_SHA256_RSA_PKCS_PSS
+  0x00001057 CKM_EDDSA
+CKM_AES_GCM with a 12-byte IV, AAD and a 128-bit tag: 58 bytes to pass to C_EncryptInit
+pkcs11: 0x0: CKR_OK
+pkcs11: 0xA0: CKR_PIN_INCORRECT
+module loaded: false

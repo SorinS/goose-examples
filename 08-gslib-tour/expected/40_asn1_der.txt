@@ -1,0 +1,15 @@
+46 bytes: 302c0201020c045a6fc3ab06092b06010401868d1f010101ff0404deadbeef170d3233313131343232313332305a
+0 d=0 hl=2 l=44 cons 0:16
+2 d=1 hl=2 l=1 prim 0:2
+5 d=1 hl=2 l=4 prim 0:12
+11 d=1 hl=2 l=9 prim 0:6
+22 d=1 hl=2 l=1 prim 0:1
+25 d=1 hl=2 l=4 prim 0:4
+31 d=1 hl=2 l=13 prim 0:23
+version 2, name Zoë, kind 1.3.6.1.4.1.99999.1, active true
+payload deadbeef, issued 1700000000
+name read as INTEGER: false
+trailing byte accepted: false
+truncated accepted:     false
+padded length accepted: false
+padded length as BER:   true, holding 7
