@@ -16,7 +16,7 @@
 //   goose run 08-gslib-tour/38_big_integers.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import crypto.bignum;
 
 fn mersenne(p: i64) -> bignum::BigInt { bignum::sub(bignum::pow(bignum::big(2), p as u64), bignum::one()) }

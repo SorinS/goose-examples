@@ -47,7 +47,7 @@ program would, from GitHub, pinned to a release tag:
 
 ```goose
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import crypto.bignum;
 ```
 
@@ -68,7 +68,7 @@ the file that declares it:
 
 ```goose
 import gslib from "../../gslib.git";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 ```
 
 crypto keeps the GitHub source gslib names, even then.

@@ -16,7 +16,7 @@
 // does that ahead of time for offline work:
 //
 //   import gslib from "SorinS/gslib@v0.9.6";
-//   import crypto from "SorinS/goose-crypto@v0.9.6";
+//   import crypto from "SorinS/goose-crypto@v0.9.8";
 //
 // To use a checkout on disk instead (say, to try unreleased changes),
 // use a path source, relative to this file. Nothing is copied, so edits
@@ -24,7 +24,7 @@
 // source):
 //
 //   import gslib from "../../gslib.git";
-//   import crypto from "SorinS/goose-crypto@v0.9.6";
+//   import crypto from "SorinS/goose-crypto@v0.9.8";
 //
 // (scripts/run_all.py --gslib DIR runs every example that way.)
 // gslib's C parts (sockets and a few others) are compiled with the
@@ -34,7 +34,7 @@
 
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import crypto.bignum;
 import crypto.bignum.sha256;
 

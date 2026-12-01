@@ -18,7 +18,7 @@ $G run preview/hex/03_digest_and_key.goose     # SHA-256 via gslib, a key in con
 ```
 
 `03_digest_and_key.goose` declares gslib from GitHub (`SorinS/gslib@v0.9.6`, with
-`SorinS/goose-crypto@v0.9.6` beside it), as chapter 8 does.
+`SorinS/goose-crypto@v0.9.8` beside it), as chapter 8 does.
 
 When goose ships the module, these move into `06-stdlib-and-os/`, with
 expected outputs.

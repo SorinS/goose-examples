@@ -14,7 +14,7 @@
 import std;
 import base64;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import gslib.jwx;
 import crypto.asn1;
 import gslib.encoding.hex;

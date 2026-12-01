@@ -15,7 +15,7 @@
 //   goose run 08-gslib-tour/61_openpgp_encrypt.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import gslib.openpgp;
 import gslib.openpgp.key;
 import gslib.openpgp.keyring;
