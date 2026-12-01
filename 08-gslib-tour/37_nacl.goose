@@ -15,7 +15,7 @@
 //
 //   goose run 08-gslib-tour/37_nacl.goose
 import std;
-import gslib from "SorinS/gslib@v0.9.6";
+import gslib from "SorinS/gslib@v0.9.8";
 import crypto from "SorinS/goose-crypto@v0.9.8";
 import crypto.bignum;
 import crypto.bignum.nacl;
