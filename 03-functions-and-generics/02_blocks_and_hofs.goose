@@ -24,6 +24,12 @@ fn each_step<F>(lo: i64, hi: i64, step: i64 = 1) {
     }
 }
 
+// The `return` in the block leaves first_multiple_of_7, not each_step.
+fn first_multiple_of_7(lo: i64, hi: i64, step: i64) -> i64 {
+    each_step(lo, hi, step) { if it % 7 == 0 { return it; } };
+    return -1;
+}
+
 fn apply_twice<F>(x: i64) -> i64 { F(F(x)) }
 
 fn inc(x: i64) -> i64 { x + 1 }
@@ -46,6 +52,7 @@ fn main() {
     print("any > 40: ", xs.any() { it > 40 }, ", count odd: ", xs.count() { it % 2 == 1 });
     sort(gaps) { a, b => a > b };
     print("gaps descending ", gaps);
+    print("first multiple of 7 in 10..40 stepping 3: ", first_multiple_of_7(10, 40, 3));
     // A named function passes the same way as a block.
     print(apply_twice(5, inc), " ", apply_twice(5) { it * 3 });
 
