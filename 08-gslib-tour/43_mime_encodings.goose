@@ -13,7 +13,7 @@
 //   goose run 08-gslib-tour/43_mime_encodings.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import gslib.mime;
 import gslib.mime.quotedprintable;
 import gslib.mime.encodedword;

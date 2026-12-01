@@ -13,7 +13,7 @@
 //   goose run 08-gslib-tour/31_key_wrap.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 import crypto.bignum.keywrap;
 import gslib.encoding.hex;

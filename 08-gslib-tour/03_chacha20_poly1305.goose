@@ -9,10 +9,10 @@
 //   goose run 08-gslib-tour/03_chacha20_poly1305.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 import crypto.bignum.chacha20;
-import crypto.entropy;
+import os;
 
 // A 12-byte nonce holding a 64-bit record number, big-endian.
 fn counter_nonce(n: u64) -> u8[12] {
@@ -23,7 +23,7 @@ fn counter_nonce(n: u64) -> u8[12] {
 
 fn main() {
     var key: u8[32] = [0; 32];
-    entropy::random_bytes(key);
+    assert(random_bytes(key));
     let header = "session 7";
 
     var sealed: u8[][>..] = [];

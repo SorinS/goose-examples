@@ -17,12 +17,11 @@ import std;
 import os;
 import base64;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 import crypto.bignum.argon2;
 import crypto.bignum.bcrypt;
 import crypto.bignum.ct;
-import crypto.entropy;
 
 let BCRYPT_COST: i64 = 6;
 let ARGON2_T:    i64 = 2;        // passes over memory
@@ -47,7 +46,7 @@ fn b64_nopad_decode(out: u8[>..]&, text: const u8[:]) -> bool {
 // $argon2id$v=19$m=1024,t=2,p=1$<salt>$<hash>
 fn argon2_hash(password: const u8[:]) -> u8[>..] {
     var salt: u8[16] = [0; 16];
-    entropy::random_bytes(salt);
+    assert(random_bytes(salt));
     let h = bignum::argon2id_key(password, salt, ARGON2_T, ARGON2_M, ARGON2_P, 32);
     var out: u8[>..] = [];
     format(out, "$argon2id$v=19$m=", ARGON2_M, ",t=", ARGON2_T, ",p=", ARGON2_P, "$");

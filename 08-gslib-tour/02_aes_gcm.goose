@@ -10,16 +10,16 @@
 //   goose run 08-gslib-tour/02_aes_gcm.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 import crypto.bignum.gcm;
-import crypto.entropy;
+import os;
 
 fn main() {
     var key:   u8[32] = [0; 32];
     var nonce: u8[12] = [0; 12];
-    entropy::random_bytes(key);
-    entropy::random_bytes(nonce);
+    assert(random_bytes(key));
+    assert(random_bytes(nonce));
 
     let header = "record 1";
     let secret = "meet me at the usual place";

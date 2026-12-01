@@ -17,7 +17,7 @@
 import std;
 import os;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import gslib.net.http;
 import gslib.net.http.conn1;
 import web.server;

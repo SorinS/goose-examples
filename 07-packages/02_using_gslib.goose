@@ -6,7 +6,7 @@
 // modules are compiled.
 //
 // gslib is built on goose-crypto, the package with the cryptography
-// (bignum, asn1, x509, tls, ssh and entropy), and names it in its own
+// (bignum, asn1, x509, tls and ssh), and names it in its own
 // entry file. The root file declares it as well, as `crypto` and from
 // exactly the source gslib names (another source does not compile), and
 // imports those modules from it: `import crypto.bignum;`.
@@ -16,7 +16,7 @@
 // does that ahead of time for offline work:
 //
 //   import gslib from "SorinS/gslib@v0.9.6";
-//   import crypto from "SorinS/goose-crypto@v0.9.5";
+//   import crypto from "SorinS/goose-crypto@v0.9.6";
 //
 // To use a checkout on disk instead (say, to try unreleased changes),
 // use a path source, relative to this file. Nothing is copied, so edits
@@ -24,7 +24,7 @@
 // source):
 //
 //   import gslib from "../../gslib.git";
-//   import crypto from "SorinS/goose-crypto@v0.9.5";
+//   import crypto from "SorinS/goose-crypto@v0.9.6";
 //
 // (scripts/run_all.py --gslib DIR runs every example that way.)
 // gslib's C parts (sockets and a few others) are compiled with the
@@ -34,7 +34,7 @@
 
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 import crypto.bignum.sha256;
 

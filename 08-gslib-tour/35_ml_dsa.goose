@@ -18,7 +18,7 @@
 //   goose run 08-gslib-tour/35_ml_dsa.goose
 import std;
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 import crypto.bignum.mldsa;
 import crypto.bignum.slhdsa;

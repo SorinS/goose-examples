@@ -9,7 +9,7 @@ only the language and its standard library; chapters 8 and 9 use
 Kerberos, NTLM, RADIUS, SMB, WebAuthn and more) that fills in what the
 standard library leaves out, with the package it is built on,
 [goose-crypto](https://github.com/SorinS/goose-crypto), which holds the
-cryptography (bignum, ASN.1, X.509, TLS, SSH and entropy); chapter 10 is
+cryptography (bignum, ASN.1, X.509, TLS and SSH); chapter 10 is
 functional programming with `fun` (Option, Result, Either and pipes), a
 package of its own carried in the chapter.
 
@@ -47,12 +47,12 @@ program would, from GitHub, pinned to a release tag:
 
 ```goose
 import gslib from "SorinS/gslib@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 import crypto.bignum;
 ```
 
 gslib is built on goose-crypto, the package with the cryptography
-(bignum, asn1, x509, tls, ssh and entropy), and names it in its own
+(bignum, asn1, x509, tls and ssh), and names it in its own
 entry file. A root file that declares gslib therefore declares crypto
 too, from exactly that source (another source is a compile error, and
 leaving it out is an error that names the line to add), and imports
@@ -68,7 +68,7 @@ the file that declares it:
 
 ```goose
 import gslib from "../../gslib.git";
-import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
 ```
 
 crypto keeps the GitHub source gslib names, even then.
@@ -228,7 +228,7 @@ only build them.
 - `36_hpke.goose`: HPKE (RFC 9180): its A.1 test vector sealed in order and exported, then a single shot to an X-Wing (ML-KEM-768 + X25519) key.
 - `37_nacl.goose`: NaCl's secretbox, box and sealed box against Go's x/crypto outputs; tampering and the wrong recipient refused.
 - `38_big_integers.goose`: arbitrary-size integers: 2^127 - 1, floor and truncating division, 50!, Miller-Rabin on Mersenne numbers, a toy RSA.
-- `39_entropy.goose`: `entropy`, where every key and nonce comes from; checking random output without printing it, why std's seeded `rng` must never make keys, and how the split packages let a program swap the source.
+- `39_random_bytes.goose`: `os::random_bytes`, where every key and nonce comes from; checking random output without printing it, and why std's seeded `rng` must never make keys.
 - `40_asn1_der.goose`: a DER record written and read field by field; trailing bytes, a cut end and a non-minimal length refused (and that last one read as BER).
 - `41_compress_formats.goose`: raw DEFLATE, zlib, bzip2 and xz round trips, CRC-32, Adler-32 and CRC-64 check values, each kind of corruption caught.
 - `42_tar.goose`: a tar archive built in memory with fixed times, listed like `tar tvf`, a file extracted, a `../` path refused.
