@@ -1,5 +1,0 @@
----
-triple:          'arm64-apple-darwin'
-binary-path:     '/Users/sorins/Dev/Goose/goose_examples.git/03-functions-and-generics/02_blocks_and_hofs'
-relocations:     []
-...
