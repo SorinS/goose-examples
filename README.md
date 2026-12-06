@@ -261,6 +261,9 @@ only build them.
 - `71_sys_info.goose`: `sys`: the host, processes, users, file stat and locks, signals as values; prints only facts that hold everywhere.
 - `72_service.goose`: *build*: one program as a Windows service, systemd unit or launchd agent, with install, start, stop and status verbs.
 - `73_sspi.goose`: *build*: Windows' SSPI: the security packages and a first Negotiate token, from the Windows login.
+- `74_hex.goose`: `hex::encode` and `hex::decode`: lowercase out, either case in, appending to a builder; bad input refused with the builder left as it was.
+- `75_hexdump.goose`: a `hexdump -C` of a file, or of a few bytes of its own, with `hex::dump`.
+- `76_hex_digest_and_key.goose`: a SHA-256 digest shown as hex and checked against FIPS 180-2's; a key read from hex text; a digit missing refused.
 
 ### [09-projects](09-projects/)
 

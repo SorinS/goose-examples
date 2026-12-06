@@ -1,0 +1,9 @@
+encode   476f6f7365007fff
+to_upper 476F6F7365007FFF
+id=0102ab
+decode   true Goose
+decode "476" false kept
+decode "47 6f 73" false kept
+decode "0x47" false kept
+decode "47:6f:73" false kept
+decode "4g" false kept

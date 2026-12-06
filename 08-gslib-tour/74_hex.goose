@@ -1,4 +1,4 @@
-// Hex text with std's `hex` module: bytes to digits and back.
+// Hex text with gslib's `hex`: bytes to digits and back.
 //
 // Teaches: encode appends two lowercase digits per byte to a builder, as
 // base64's encode does; capitals are std's to_upper over what it appended;
@@ -6,13 +6,12 @@
 // the builder as it was when it wasn't. Printing a u8 array writes its raw
 // bytes, so a digest or a key is printed through hex.
 //
-// Needs a goose whose standard library has `hex` (aardappel/goose#445; not
-// in a goose release yet):
-//
-//   goose run preview/hex/01_encode_decode.goose
+//   goose run 08-gslib-tour/74_hex.goose
 
 import std;
-import hex;
+import gslib from "SorinS/gslib@v0.9.8";
+import crypto from "SorinS/goose-crypto@v0.9.8";
+import gslib.encoding.hex;
 
 fn main() {
     let bytes = "Goose\x00\x7f\xff";

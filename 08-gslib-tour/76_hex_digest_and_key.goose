@@ -1,20 +1,17 @@
-// Digests and keys as hex: std's `hex` with goose-crypto's SHA-256.
+// Digests and keys as hex: gslib's `hex` with goose-crypto's SHA-256.
 //
 // Teaches: show a SHA-256 digest with hex::encode and check it against a
 // published value by decoding that; read a key from hex text and show it
 // back; refuse a key with a digit missing.
 //
-// Needs a goose whose standard library has `hex` (aardappel/goose#445; not
-// in a goose release yet):
-//
-//   goose run preview/hex/03_digest_and_key.goose
+//   goose run 08-gslib-tour/76_hex_digest_and_key.goose
 
 import std;
-import hex;
 import gslib from "SorinS/gslib@v0.9.8";
 import crypto from "SorinS/goose-crypto@v0.9.8";
 import crypto.bignum;
 import crypto.bignum.sha256;
+import gslib.encoding.hex;
 
 // FIPS 180-2's SHA-256("abc").
 let ABC = "BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD";
